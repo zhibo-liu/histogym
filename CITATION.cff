@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use HistoGym, please cite the paper below."
+title: "HistoGym"
+version: "2.0.0"
+license: MIT
+repository-code: "https://github.com/zhibo-liu/histogym"
+authors:
+  - family-names: Liu
+    given-names: Zhi-Bo
+    orcid: "https://orcid.org/0000-0003-2348-3677"
+  - family-names: Zhang
+    given-names: Yuchen
+    orcid: "https://orcid.org/0009-0003-6855-9775"
+  - family-names: Shen
+    given-names: Jia
+    orcid: "https://orcid.org/0009-0006-4517-0048"
+  - family-names: Wang
+    given-names: Jizhao
+    orcid: "https://orcid.org/0000-0002-5061-0021"
+  - family-names: Liu
+    given-names: Qidong
+    orcid: "https://orcid.org/0000-0002-0751-2602"
+  - family-names: Li
+    given-names: Chen
+    orcid: "https://orcid.org/0000-0002-0079-3106"
+preferred-citation:
+  type: article
+  title: "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget"
+  authors:
+    - family-names: Liu
+      given-names: Zhi-Bo
+    - family-names: Zhang
+      given-names: Yuchen
+    - family-names: Shen
+      given-names: Jia
+    - family-names: Wang
+      given-names: Jizhao
+    - family-names: Liu
+      given-names: Qidong
+    - family-names: Li
+      given-names: Chen
+  year: 2026
+  journal: "arXiv preprint"
+  # TODO(after the arXiv announcement): add
+  #   identifiers:
+  #     - type: other
+  #       value: "arXiv:XXXX.XXXXX"

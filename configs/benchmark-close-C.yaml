@@ -1,0 +1,28 @@
+# v0.3.13（任务书 40-C）：四子格放大对照 zoom_children=4（= action_set quad，Discrete(10)，
+# afterstate (10, D)）× tuned PPO {lr 1e-4, n_steps 2048, ent_coef 0} × {L5, L7, full} × seeds 0–2。
+# 各档 config 与 38-A / 37-B2 的 tuned 同档相同（configs/ppo_l5.yaml / ppo_l7.yaml / ppo_lnull.yaml
+# + mmap），total_timesteps 500k 同 38；只多 zoom_children: 4。run 名 close-C-z4-l<L>-s<seed>。
+# scripts/benchmark.py --grid configs/benchmark-close-C.yaml {--dry_run | --run | --collect}
+name: close-C
+ablation: true
+name_prefix: close
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {feature_store_mode: mmap}
+extra:
+  - {group: C, variant: z4-lfull, config: configs/ppo_lnull.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l7, config: configs/ppo_l7.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l5, config: configs/ppo_l5.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+
+run_order: [C]
+gpus: [1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

@@ -1,0 +1,13 @@
+L,category,slide,window,label,source,rep,success,steps,bfs_steps,n_corr,tiles,k_max,rule,actions
+3,best,test_033,15 38 40,micro,det,0,1,6,6,0,6,2,strict,4 4 1 2 1 2
+3,worst,test_046,14 26 12,micro,det,0,0,20,6,0,5,2,strict,4 4 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+3,interesting,test_040,15 11 47,macro,sto,0,1,11,6,0,8,2,fallback:steps>=1.5bfs@sto,4 3 1 4 3 2 3 3 0 1 1
+5,best,test_097,13 2 19,micro,det,0,1,7,7,0,8,4,strict,4 4 2 4 2 4 0
+5,worst,test_010,13 9 18,micro,det,0,0,20,9,0,7,2,strict,4 1 3 4 3 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+5,interesting,test_026,12 8 5,macro,sto,5,1,18,7,2,12,4,strict@sto,4 4 0 4 5 4 5 3 2 0 4 5 3 1 1 3 4 4
+7,best,test_068,11 1 5,macro,det,0,1,7,7,0,8,6,strict,4 4 0 4 4 4 4
+7,worst,test_002,11 0 4,macro,det,0,0,36,17,0,1,0,strict,5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+7,interesting,test_113,10 1 2,macro,sto,5,1,33,7,2,10,6,strict@sto,4 4 4 5 0 4 5 5 4 4 5 4 5 0 4 5 0 0 4 5 4 5 4 5 4 5 0 5 4 4 4 4 4
+full,best,test_064,8 0 0,micro,det,0,0,48,15,0,1,0,fallback:no-success-deepest-on-tumour,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+full,worst,test_097,8 0 0,micro,det,0,0,48,15,0,1,0,strict,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6
+full,interesting,test_010,8 0 0,micro,det,0,0,48,14,0,1,0,fallback:no-success-most-tiles,6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6 6

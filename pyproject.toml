@@ -1,0 +1,52 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "histogym"
+version = "2.0.0"
+description = "HistoGym: a benchmark for navigating whole-slide pathology images under an observation budget"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+  {name = "Zhi-Bo Liu"}, {name = "Yuchen Zhang"}, {name = "Jia Shen"},
+  {name = "Jizhao Wang"}, {name = "Qidong Liu"}, {name = "Chen Li"},
+]
+keywords = ["computational pathology", "whole-slide images", "reinforcement learning", "gymnasium", "benchmark"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "gymnasium>=1.0",
+  "numpy",
+  "openslide-python>=1.4",
+  "openslide-bin",
+  "shapely>=2.0",
+  "pillow",
+  "matplotlib",
+  "h5py",
+  "opencv-python-headless",
+]
+
+[project.optional-dependencies]
+# agents trained by reinforcement or imitation learning, tile classifiers, statistics
+rl = ["torch", "stable-baselines3>=2.4", "sb3-contrib", "scikit-learn", "scipy", "pandas", "pyyaml", "tqdm", "tensorboard"]
+# feature extraction with pretrained encoders
+encoders = ["torch", "torchvision", "timm", "transformers", "huggingface_hub"]
+# vision-language model agents
+vlm = ["openai", "anthropic"]
+dev = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/zhibo-liu/histogym"
+
+[tool.setuptools.packages.find]
+include = ["histogym*"]
+
+[tool.setuptools.package-data]
+histogym = ["policies/prompts/*.md"]

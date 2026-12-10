@@ -1,0 +1,16 @@
+method,encoder,L,success,tiles_observed
+bc-bfs,gigapath-flash,5,0.4608,34.8110
+bc-bfs,resnet50,5,0.4172,31.1815
+bc-bfs,virchow2,3,0.8703,10.8778
+bc-bfs,virchow2,5,0.6270,28.4459
+bc-bfs,virchow2,7,0.2516,71.2083
+bc-bfs,virchow2,full,0.0647,73.7367
+dagger-bfs,gigapath-flash,5,0.4901,24.7867
+dagger-bfs,resnet50,5,0.3552,22.8313
+dagger-bfs,virchow2,3,0.8216,10.6166
+dagger-bfs,virchow2,5,0.5813,21.8566
+dagger-bfs,virchow2,7,0.3536,39.0630
+dagger-bfs,virchow2,full,0.2429,65.5762
+ppo,gigapath-flash,5,0.4350,34.2882
+ppo,resnet50,5,0.4182,32.7366
+ppo,virchow2,5,0.6106,26.7842

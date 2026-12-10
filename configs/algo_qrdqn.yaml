@@ -1,0 +1,8 @@
+# v0.3.2（任务书 29 §5 F10，06 §15.3 F10）：QR-DQN（sb3-contrib）替换 A2C。键同 DQN +
+# n_quantiles 50（sb3-contrib 默认，写出来只为显式）；env 键从 configs/ppo_l*.yaml 合并。
+buffer_size: 100000
+learning_starts: 5000
+train_freq: 4
+target_update_interval: 1000
+exploration_fraction: 0.2
+policy_kwargs: {net_arch: [256, 256], n_quantiles: 50}

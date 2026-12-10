@@ -1,0 +1,11 @@
+panel,id,family,run,seed,L,slide,window,label,mode,rep,steps,bfs_steps,success,descent_success,descent_steps,bfs_rendered_steps,ppo_render,descent_render,bfs_render,ppo_file,descent_file,bfs_file
+a,a1,ppo-tuned,tuned-A-l6-s0,0,6,test_094,11 2 2,macro,sto,3,9,7,1,1,,,ok,,,videos/examples47/a/a1-ppo-L6-test_094.mp4,,
+a,a2,ppo-tuned,tuned-A-l6-s2,2,6,test_038,12 2 7,micro,sto,7,9,7,1,1,,,ok,,,videos/examples47/a/a2-ppo-L6-test_038.mp4,,
+a,a3,ppo-tuned,tuned-A-l6-s2,2,6,test_051,12 4 7,macro,sto,2,9,6,1,1,,,ok,,,videos/examples47/a/a3-ppo-L6-test_051.mp4,,
+b,b1,ppo-tuned,tuned-A-l5-s0,0,5,test_074,13 9 17,micro,det,0,6,6,1,0,20,6,ok,ok,ok,videos/examples47/b/b1-ppo-L5-test_074.mp4,videos/examples47/b/b1-descent-L5-test_074.mp4,videos/examples47/b/b1-bfs-L5-test_074.mp4
+b,b2,ppo-tuned,tuned-A-l6-s0,0,6,test_102,12 5 4,micro,sto,1,6,6,1,0,28,6,ok,ok,ok,videos/examples47/b/b2-ppo-L6-test_102.mp4,videos/examples47/b/b2-descent-L6-test_102.mp4,videos/examples47/b/b2-bfs-L6-test_102.mp4
+b,b3,ppo-tuned,tuned-A-l6-s0,0,6,test_069,12 6 2,micro,det,0,9,8,1,0,28,8,ok,ok,ok,videos/examples47/b/b3-ppo-L6-test_069.mp4,videos/examples47/b/b3-descent-L6-test_069.mp4,videos/examples47/b/b3-bfs-L6-test_069.mp4
+c,c1,ppo-tuned,paper-B2-lr1e-4-n2048-e0-s0,0,7,test_105,10 0 0,macro,det,0,36,10,0,1,14,10,ok,ok,ok,videos/examples47/c/c1-ppo-L7-test_105.mp4,videos/examples47/c/c1-descent-L7-test_105.mp4,videos/examples47/c/c1-bfs-L7-test_105.mp4
+c,c2,ppo-tuned,paper-B2-lr1e-4-n2048-e0-s0,0,7,test_002,11 0 4,macro,det,0,36,17,0,1,17,17,ok,ok,ok,videos/examples47/c/c2-ppo-L7-test_002.mp4,videos/examples47/c/c2-descent-L7-test_002.mp4,videos/examples47/c/c2-bfs-L7-test_002.mp4
+c,c3,ppo-tuned,paper-B2-lr1e-4-n2048-e0-s2,2,7,test_082,11 1 2,macro,det,0,36,8,0,1,14,8,ok,ok,ok,videos/examples47/c/c3-ppo-L7-test_082.mp4,videos/examples47/c/c3-descent-L7-test_082.mp4,videos/examples47/c/c3-bfs-L7-test_082.mp4
+c,c0,ppo-tuned,paper-B2-lr1e-4-n2048-e0-s0,0,7,test_113,10 1 2,macro,det,0,9,7,1,1,12,7,ok,ok,ok,videos/examples47/c/c0-ppo-L7-test_113.mp4,videos/examples47/c/c0-descent-L7-test_113.mp4,videos/examples47/c/c0-bfs-L7-test_113.mp4

@@ -1,0 +1,17 @@
+# v0.3.2（任务书 29 步骤 4 第 3 点）：用 28 的九个 run 测 benchmark.py 的续跑与汇总。
+# 名字沿用 28（m1c-<enc>-l5-s<k>），只含 PPO × L=5。
+name: m1c
+name_pattern: "m1c-{encoder}-l{L}-s{seed}"
+algos: [ppo]
+encoders: [resnet50, gigapath-flash, virchow2]
+levels: [5]
+seeds: [0, 1, 2]
+total_timesteps: 500000
+configs:
+  5: configs/ppo_l5.yaml
+gpus: [0, 1]
+per_gpu: 5
+budget: 100
+reserve: 8
+mem_gb:
+  ppo: {resnet50: 19, gigapath-flash: 15, virchow2: 25}

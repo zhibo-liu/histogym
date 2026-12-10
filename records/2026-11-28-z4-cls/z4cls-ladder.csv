@@ -1,0 +1,4 @@
+family,L,sto,ci_lo,ci_hi,det,n_seeds,n_windows,seed_min,seed_max,tiles_observed,steps,policy_entropy_end,callback_sto_peak,callback_sto_last,wall_h,runs,n_seeds_done
+ppo-tuned-z4-cls,full,0.2012,0.1516,0.2527,0.0709,3,47,0.1755,0.2181,100.547,42.8298,1.9032,0.242,0.2048,1.7757,z4cls-A-lfull-s0..2,3
+ppo-tuned-z4-cls,7,0.4646,0.4082,0.521,0.3,3,80,0.4625,0.4672,64.3302,25.4255,2.0249,0.4802,0.4448,1.7433,z4cls-A-l7-s0..2,3
+ppo-tuned-z4-cls,5,0.7287,0.6804,0.7758,0.5794,3,84,0.7113,0.744,26.1806,9.7887,1.7995,0.7832,0.7356,1.3947,z4cls-A-l5-s0..2,3

@@ -1,0 +1,5 @@
+slide,label,L,n_cand,n_solvable,n_eval,bfs_median
+test_068,macro,5,9,8,2,6.0
+test_068,macro,7,4,3,2,10
+test_097,micro,5,1,1,1,7
+test_097,micro,7,1,1,1,10

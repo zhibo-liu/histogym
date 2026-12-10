@@ -1,0 +1,18 @@
+slide,source_name,set,reason
+tumor_012,random_slide_162,c16-train,C16 tumor relabelled negative by Camelyon+
+tumor_017,,c16-train,no name-convert mapping
+tumor_024,random_slide_8,c16-train,C16 tumor relabelled negative by Camelyon+
+tumor_047,random_slide_7,c16-train,C16 tumor relabelled negative by Camelyon+
+tumor_051,,c16-train,no name-convert mapping
+tumor_061,,c16-train,no name-convert mapping
+tumor_063,,c16-train,no name-convert mapping
+tumor_067,,c16-train,no name-convert mapping
+tumor_077,,c16-train,no name-convert mapping
+tumor_082,,c16-train,no name-convert mapping
+tumor_097,,c16-train,no name-convert mapping
+tumor_105,,c16-train,no name-convert mapping
+tumor_106,,c16-train,no name-convert mapping
+normal_034,random_slide_6,c16-train,"positive, no XML"
+tumor_012,random_slide_162,c16-train,has XML but no C16 tif via name-convert
+test_037,,c16-val,"positive, no XML"
+test_114,,c16-val,"positive, no XML"

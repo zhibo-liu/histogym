@@ -1,0 +1,193 @@
+panel,class,L,tau,value
+solvable windows / candidates,macro,3,0.05,0.9677
+solvable windows / candidates,macro,3,0.1,0.9675
+solvable windows / candidates,macro,3,0.25,0.9677
+solvable windows / candidates,macro,3,0.5,0.9702
+solvable windows / candidates,macro,4,0.05,0.9724
+solvable windows / candidates,macro,4,0.1,0.9711
+solvable windows / candidates,macro,4,0.25,0.9726
+solvable windows / candidates,macro,4,0.5,0.9778
+solvable windows / candidates,macro,5,0.05,0.9818
+solvable windows / candidates,macro,5,0.1,0.9789
+solvable windows / candidates,macro,5,0.25,0.9831
+solvable windows / candidates,macro,5,0.5,0.9854
+solvable windows / candidates,macro,6,0.05,0.988
+solvable windows / candidates,macro,6,0.1,0.986
+solvable windows / candidates,macro,6,0.25,0.9898
+solvable windows / candidates,macro,6,0.5,0.9937
+solvable windows / candidates,macro,7,0.05,0.9918
+solvable windows / candidates,macro,7,0.1,0.9918
+solvable windows / candidates,macro,7,0.25,0.9917
+solvable windows / candidates,macro,7,0.5,0.9957
+solvable windows / candidates,macro,8,0.05,1.0
+solvable windows / candidates,macro,8,0.1,1.0
+solvable windows / candidates,macro,8,0.25,1.0
+solvable windows / candidates,macro,8,0.5,1.0
+solvable windows / candidates,macro,9,0.05,1.0
+solvable windows / candidates,macro,9,0.1,1.0
+solvable windows / candidates,macro,9,0.25,1.0
+solvable windows / candidates,macro,9,0.5,1.0
+solvable windows / candidates,macro,null,0.05,1.0
+solvable windows / candidates,macro,null,0.1,1.0
+solvable windows / candidates,macro,null,0.25,1.0
+solvable windows / candidates,macro,null,0.5,1.0
+slides with ≥1 solvable window,macro,3,0.05,1.0
+slides with ≥1 solvable window,macro,3,0.1,1.0
+slides with ≥1 solvable window,macro,3,0.25,1.0
+slides with ≥1 solvable window,macro,3,0.5,1.0
+slides with ≥1 solvable window,macro,4,0.05,1.0
+slides with ≥1 solvable window,macro,4,0.1,1.0
+slides with ≥1 solvable window,macro,4,0.25,1.0
+slides with ≥1 solvable window,macro,4,0.5,1.0
+slides with ≥1 solvable window,macro,5,0.05,1.0
+slides with ≥1 solvable window,macro,5,0.1,1.0
+slides with ≥1 solvable window,macro,5,0.25,1.0
+slides with ≥1 solvable window,macro,5,0.5,1.0
+slides with ≥1 solvable window,macro,6,0.05,1.0
+slides with ≥1 solvable window,macro,6,0.1,1.0
+slides with ≥1 solvable window,macro,6,0.25,1.0
+slides with ≥1 solvable window,macro,6,0.5,1.0
+slides with ≥1 solvable window,macro,7,0.05,1.0
+slides with ≥1 solvable window,macro,7,0.1,1.0
+slides with ≥1 solvable window,macro,7,0.25,1.0
+slides with ≥1 solvable window,macro,7,0.5,1.0
+slides with ≥1 solvable window,macro,8,0.05,1.0
+slides with ≥1 solvable window,macro,8,0.1,1.0
+slides with ≥1 solvable window,macro,8,0.25,1.0
+slides with ≥1 solvable window,macro,8,0.5,1.0
+slides with ≥1 solvable window,macro,9,0.05,1.0
+slides with ≥1 solvable window,macro,9,0.1,1.0
+slides with ≥1 solvable window,macro,9,0.25,1.0
+slides with ≥1 solvable window,macro,9,0.5,1.0
+slides with ≥1 solvable window,macro,null,0.05,1.0
+slides with ≥1 solvable window,macro,null,0.1,1.0
+slides with ≥1 solvable window,macro,null,0.25,1.0
+slides with ≥1 solvable window,macro,null,0.5,1.0
+solvable windows / candidates,micro,3,0.05,0.8899
+solvable windows / candidates,micro,3,0.1,0.8951
+solvable windows / candidates,micro,3,0.25,0.8851
+solvable windows / candidates,micro,3,0.5,0.905
+solvable windows / candidates,micro,4,0.05,0.9218
+solvable windows / candidates,micro,4,0.1,0.9226
+solvable windows / candidates,micro,4,0.25,0.9102
+solvable windows / candidates,micro,4,0.5,0.9394
+solvable windows / candidates,micro,5,0.05,0.9713
+solvable windows / candidates,micro,5,0.1,0.9588
+solvable windows / candidates,micro,5,0.25,0.9481
+solvable windows / candidates,micro,5,0.5,0.969
+solvable windows / candidates,micro,6,0.05,0.9922
+solvable windows / candidates,micro,6,0.1,0.9843
+solvable windows / candidates,micro,6,0.25,0.9661
+solvable windows / candidates,micro,6,0.5,0.98
+solvable windows / candidates,micro,7,0.05,1.0
+solvable windows / candidates,micro,7,0.1,1.0
+solvable windows / candidates,micro,7,0.25,0.9888
+solvable windows / candidates,micro,7,0.5,0.9875
+solvable windows / candidates,micro,8,0.05,1.0
+solvable windows / candidates,micro,8,0.1,1.0
+solvable windows / candidates,micro,8,0.25,1.0
+solvable windows / candidates,micro,8,0.5,1.0
+solvable windows / candidates,micro,9,0.05,1.0
+solvable windows / candidates,micro,9,0.1,1.0
+solvable windows / candidates,micro,9,0.25,1.0
+solvable windows / candidates,micro,9,0.5,1.0
+solvable windows / candidates,micro,null,0.05,1.0
+solvable windows / candidates,micro,null,0.1,1.0
+solvable windows / candidates,micro,null,0.25,1.0
+solvable windows / candidates,micro,null,0.5,1.0
+slides with ≥1 solvable window,micro,3,0.05,1.0
+slides with ≥1 solvable window,micro,3,0.1,1.0
+slides with ≥1 solvable window,micro,3,0.25,1.0
+slides with ≥1 solvable window,micro,3,0.5,0.9362
+slides with ≥1 solvable window,micro,4,0.05,1.0
+slides with ≥1 solvable window,micro,4,0.1,1.0
+slides with ≥1 solvable window,micro,4,0.25,1.0
+slides with ≥1 solvable window,micro,4,0.5,0.9787
+slides with ≥1 solvable window,micro,5,0.05,1.0
+slides with ≥1 solvable window,micro,5,0.1,1.0
+slides with ≥1 solvable window,micro,5,0.25,1.0
+slides with ≥1 solvable window,micro,5,0.5,0.9787
+slides with ≥1 solvable window,micro,6,0.05,1.0
+slides with ≥1 solvable window,micro,6,0.1,1.0
+slides with ≥1 solvable window,micro,6,0.25,1.0
+slides with ≥1 solvable window,micro,6,0.5,0.9787
+slides with ≥1 solvable window,micro,7,0.05,1.0
+slides with ≥1 solvable window,micro,7,0.1,1.0
+slides with ≥1 solvable window,micro,7,0.25,1.0
+slides with ≥1 solvable window,micro,7,0.5,0.9787
+slides with ≥1 solvable window,micro,8,0.05,1.0
+slides with ≥1 solvable window,micro,8,0.1,1.0
+slides with ≥1 solvable window,micro,8,0.25,1.0
+slides with ≥1 solvable window,micro,8,0.5,0.9787
+slides with ≥1 solvable window,micro,9,0.05,1.0
+slides with ≥1 solvable window,micro,9,0.1,1.0
+slides with ≥1 solvable window,micro,9,0.25,1.0
+slides with ≥1 solvable window,micro,9,0.5,0.9787
+slides with ≥1 solvable window,micro,null,0.05,1.0
+slides with ≥1 solvable window,micro,null,0.1,1.0
+slides with ≥1 solvable window,micro,null,0.25,1.0
+slides with ≥1 solvable window,micro,null,0.5,1.0
+solvable windows / candidates,itc,3,0.05,0.7692
+solvable windows / candidates,itc,3,0.1,0.8182
+solvable windows / candidates,itc,3,0.25,0.5714
+solvable windows / candidates,itc,3,0.5,1.0
+solvable windows / candidates,itc,4,0.05,0.9
+solvable windows / candidates,itc,4,0.1,0.8889
+solvable windows / candidates,itc,4,0.25,0.8571
+solvable windows / candidates,itc,4,0.5,1.0
+solvable windows / candidates,itc,5,0.05,0.875
+solvable windows / candidates,itc,5,0.1,0.8571
+solvable windows / candidates,itc,5,0.25,1.0
+solvable windows / candidates,itc,5,0.5,1.0
+solvable windows / candidates,itc,6,0.05,0.875
+solvable windows / candidates,itc,6,0.1,0.8571
+solvable windows / candidates,itc,6,0.25,1.0
+solvable windows / candidates,itc,6,0.5,1.0
+solvable windows / candidates,itc,7,0.05,1.0
+solvable windows / candidates,itc,7,0.1,1.0
+solvable windows / candidates,itc,7,0.25,1.0
+solvable windows / candidates,itc,7,0.5,1.0
+solvable windows / candidates,itc,8,0.05,1.0
+solvable windows / candidates,itc,8,0.1,1.0
+solvable windows / candidates,itc,8,0.25,1.0
+solvable windows / candidates,itc,8,0.5,1.0
+solvable windows / candidates,itc,9,0.05,1.0
+solvable windows / candidates,itc,9,0.1,1.0
+solvable windows / candidates,itc,9,0.25,0.75
+solvable windows / candidates,itc,9,0.5,1.0
+solvable windows / candidates,itc,null,0.05,1.0
+solvable windows / candidates,itc,null,0.1,1.0
+solvable windows / candidates,itc,null,0.25,1.0
+solvable windows / candidates,itc,null,0.5,0.75
+slides with ≥1 solvable window,itc,3,0.05,1.0
+slides with ≥1 solvable window,itc,3,0.1,1.0
+slides with ≥1 solvable window,itc,3,0.25,0.75
+slides with ≥1 solvable window,itc,3,0.5,0.25
+slides with ≥1 solvable window,itc,4,0.05,1.0
+slides with ≥1 solvable window,itc,4,0.1,1.0
+slides with ≥1 solvable window,itc,4,0.25,1.0
+slides with ≥1 solvable window,itc,4,0.5,0.25
+slides with ≥1 solvable window,itc,5,0.05,1.0
+slides with ≥1 solvable window,itc,5,0.1,1.0
+slides with ≥1 solvable window,itc,5,0.25,1.0
+slides with ≥1 solvable window,itc,5,0.5,0.25
+slides with ≥1 solvable window,itc,6,0.05,1.0
+slides with ≥1 solvable window,itc,6,0.1,1.0
+slides with ≥1 solvable window,itc,6,0.25,1.0
+slides with ≥1 solvable window,itc,6,0.5,0.25
+slides with ≥1 solvable window,itc,7,0.05,1.0
+slides with ≥1 solvable window,itc,7,0.1,1.0
+slides with ≥1 solvable window,itc,7,0.25,1.0
+slides with ≥1 solvable window,itc,7,0.5,0.25
+slides with ≥1 solvable window,itc,8,0.05,1.0
+slides with ≥1 solvable window,itc,8,0.1,1.0
+slides with ≥1 solvable window,itc,8,0.25,1.0
+slides with ≥1 solvable window,itc,8,0.5,0.25
+slides with ≥1 solvable window,itc,9,0.05,1.0
+slides with ≥1 solvable window,itc,9,0.1,1.0
+slides with ≥1 solvable window,itc,9,0.25,0.75
+slides with ≥1 solvable window,itc,9,0.5,0.25
+slides with ≥1 solvable window,itc,null,0.05,1.0
+slides with ≥1 solvable window,itc,null,0.1,1.0
+slides with ≥1 solvable window,itc,null,0.25,1.0
+slides with ≥1 solvable window,itc,null,0.5,0.75

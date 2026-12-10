@@ -1,0 +1,13 @@
+method,encoder,L,success,tiles_observed,prompt
+vlm-deepseek@jump,,5,0.4524,25.5952,navigate-7
+vlm-deepseek@jump,,7,0.3375,63.1375,navigate-7
+vlm-deepseek@jump,,full,0.0426,73.1064,navigate-7
+vlm-deepseek@step,,5,0.5000,30.3810,navigate-7-react
+vlm-deepseek@step,,7,0.3375,55.4625,navigate-7-react
+vlm-deepseek@step,,full,0.1915,82.1489,navigate-7-react
+vlm-qwen@jump,,5,0.3929,24.1190,navigate-7
+vlm-qwen@jump,,7,0.2625,48.2875,navigate-7
+vlm-qwen@jump,,full,0.0426,40.7021,navigate-7
+vlm-qwen@step,,5,0.4167,28.8333,navigate-7-react
+vlm-qwen@step,,7,0.2250,52.3500,navigate-7-react
+vlm-qwen@step,,full,0.1915,76.9574,navigate-7-react

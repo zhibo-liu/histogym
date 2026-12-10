@@ -1,0 +1,21 @@
+n,provider,interface,prompt,levels,slide,window,label,category,note
+1,deepseek,step,react,7,test_117,11 1 3,itc,误判正常组织为肿瘤,先横移再下钻到目标层，把「偏淡」区域当肿瘤在几块 tile 间追
+2,deepseek,step,base,7,test_016,10 2 1,macro,一路 zoom 不横移,连 6 次 ZOOM_IN 钻到窗口正中，到底后只在邻格试探
+3,deepseek,step,base,7,test_061,11 1 4,macro,一路 zoom 不横移,连 6 次 ZOOM_IN 到底，然后沿一行一直向右扫
+4,deepseek,jump,base,5,test_104,13 9 16,macro,一路 zoom 不横移,第一问直接跳到目标层（7 步），之后沿一列逐格向下
+5,deepseek,jump,react,full,test_110,8 0 0,micro,其他（跳转把步数用完）,7 次询问、每次 6–13 步的远跳，落在脂肪里，48 步用完
+6,deepseek,step,react,7,test_102,11 0 2,micro,误判正常组织为肿瘤,到目标层后称看到「非典型细胞」一路向右追，overlap 始终 ≈ 0
+7,deepseek,step,react,7,test_038,11 2 3,micro,误判正常组织为肿瘤,沿包膜边缘把淡染区当肿瘤，下到目标层后继续向右
+8,deepseek,step,base,full,test_097,8 0 0,micro,一路 zoom 不横移,10 步里 9 次 ZOOM_IN 到最深层，之后横向扫
+9,deepseek,step,base,5,test_079,12 6 3,micro,原地打转,目标层上沿包膜在 3×2 块 tile 里上下左右来回
+10,qwen,step,react,7,test_011,11 2 5,itc,边界反复,第 2 层贴窗口边：LEFT / UP 是 no-op，反复 ZOOM_OUT → ZOOM_IN → LEFT
+11,qwen,jump,base,7,test_121,11 1 4,macro,一路 zoom 不横移,第一问直接跳到目标层（9 步），之后逐格向右再折回
+12,qwen,step,react,full,test_075,8 0 0,macro,其他（粗层踩到肿瘤、下钻后走丢）,粗层 overlap 到过 0.59，下钻后落到旁边，目标层没再碰到
+13,qwen,jump,base,5,test_027,13 7 15,macro,原地打转,跳到窗口上沿后在第 6–12 列来回；途中粗层 overlap 0.71 但目标层 tile 不足 τ
+14,qwen,step,react,7,test_061,11 1 4,macro,原地打转,第 4 层绕一圈回到原处，再 ZOOM_IN / ZOOM_OUT 往返
+15,qwen,jump,base,5,test_048,12 3 5,micro,一路 zoom 不横移,第一问跳到目标层左上角（空白背景），之后只在邻格挪
+16,qwen,step,react,5,test_066,13 15 4,micro,原地打转,第 3 ↔ 4 层 ZOOM_IN / ZOOM_OUT 往返，再在第 4 层上下左右
+17,qwen,jump,react,7,test_097,11 0 4,micro,其他（跳转把步数用完）,跳到目标层 → 跳回根 → 再跳到目标层，最后一跳要 32 步
+18,qwen,step,react,5,test_008,12 6 4,micro,原地打转,第 3、4 层上 UP / DOWN 往返，20 步里没到几次目标层
+19,qwen,step,base,full,test_010,8 0 0,micro,一路 zoom 不横移,第 2 层 UP / DOWN 各试一次（no-op）后连 6 次 ZOOM_IN
+20,qwen,jump,base,5,test_065,12 5 2,micro,原地打转,目标层上在 3 块 tile 间左右来回，交替称「有肿瘤」「是脂肪」

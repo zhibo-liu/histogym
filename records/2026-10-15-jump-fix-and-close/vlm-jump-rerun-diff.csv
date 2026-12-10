@@ -1,0 +1,12 @@
+run,control,n_old,n_new,n_common,n_changed,changed_fields,success_old,success_new,plan_none_ep_old,plan_none_ep_new,plan_none_q_new,plan_self_ep_new,plan_self_q_new,plan_retry_q_new,plan_timeout_q_new,new_calls,calls,usd_new_calls_est,new_calls_in_changed
+vlm-deepseek-deepseek-flash-jump-navigate-7-montage-L5-t0,True,84,84,84,0,,0.4524,0.4524,0,0,0,4,4,0,0,0,739,0.0000,0
+vlm-deepseek-deepseek-flash-jump-navigate-7-montage-L7-t0,False,80,80,80,1,n_plan_none;success;tiles_observed,0.3500,0.3375,1,0,0,14,36,1,1,28,1600,0.0224,28
+vlm-deepseek-deepseek-flash-jump-navigate-7-montage-Lfull-t0,True,47,47,47,0,,0.0426,0.0426,0,0,0,43,395,19,0,0,1398,0.0000,0
+vlm-deepseek-deepseek-flash-jump-navigate-7-react-montage-L5-t0,True,84,84,84,0,,0.4762,0.4762,0,0,0,3,5,0,0,0,633,0.0000,0
+vlm-deepseek-deepseek-flash-jump-navigate-7-react-montage-L7-t0,False,80,80,80,0,,0.2250,0.2250,1,1,3,4,5,2,2,3,1090,0.0028,0
+vlm-deepseek-deepseek-flash-jump-navigate-7-react-montage-Lfull-t0,False,47,47,47,16,n_plan_none;n_plan_retry;success;tiles_observed,0.1489,0.1277,20,11,17,0,0,40,4,113,495,0.1040,107
+vlm-qwen-qwen3.7-plus-jump-navigate-7-react-separate-L5-t0,True,84,84,84,0,,0.4048,0.4048,0,0,0,9,44,0,0,0,579,0.0000,0
+vlm-qwen-qwen3.7-plus-jump-navigate-7-react-separate-L7-t0,False,80,80,80,5,n_plan_none;success;tiles_observed,0.1625,0.1750,6,3,13,23,184,7,7,58,868,0.0683,56
+vlm-qwen-qwen3.7-plus-jump-navigate-7-separate-L5-t0,True,84,84,84,0,,0.3929,0.3929,0,0,0,2,2,0,0,0,717,0.0000,0
+vlm-qwen-qwen3.7-plus-jump-navigate-7-separate-L7-t0,False,80,80,80,1,tiles_observed,0.2625,0.2625,1,1,17,1,1,3,3,42,1323,0.0429,42
+vlm-qwen-qwen3.7-plus-jump-navigate-7-separate-Lfull-t0,False,46,47,46,7,n_plan_none;n_plan_retry;tiles_observed,0.0435,0.0426,7,1,3,0,0,43,8,38,507,0.0398,31

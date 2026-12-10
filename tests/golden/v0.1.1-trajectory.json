@@ -1,0 +1,2417 @@
+{
+  "seed": 4,
+  "tile_size": 128,
+  "n_steps": 200,
+  "trajectory": [
+    {
+      "step": 0,
+      "pos": [
+        9.0,
+        0.0,
+        0.0
+      ],
+      "reward": null,
+      "obs_sha256": "224a7f11172bc784b138ce9ee4212b2b6b4a8b59629ec1fa1beb582ab925166d"
+    },
+    {
+      "step": 1,
+      "action": 5,
+      "pos": [
+        9.0,
+        0.0,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "224a7f11172bc784b138ce9ee4212b2b6b4a8b59629ec1fa1beb582ab925166d"
+    },
+    {
+      "step": 2,
+      "action": 6,
+      "pos": [
+        9.0,
+        0.0,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "224a7f11172bc784b138ce9ee4212b2b6b4a8b59629ec1fa1beb582ab925166d"
+    },
+    {
+      "step": 3,
+      "action": 6,
+      "pos": [
+        9.0,
+        0.0,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "224a7f11172bc784b138ce9ee4212b2b6b4a8b59629ec1fa1beb582ab925166d"
+    },
+    {
+      "step": 4,
+      "action": 3,
+      "pos": [
+        9.0,
+        0.5,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "014512e750c59fb4335a32554782e273ec0f57c3c12cf987fb4cb7ef238e9aae"
+    },
+    {
+      "step": 5,
+      "action": 6,
+      "pos": [
+        9.0,
+        0.5,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "014512e750c59fb4335a32554782e273ec0f57c3c12cf987fb4cb7ef238e9aae"
+    },
+    {
+      "step": 6,
+      "action": 6,
+      "pos": [
+        9.0,
+        0.5,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "014512e750c59fb4335a32554782e273ec0f57c3c12cf987fb4cb7ef238e9aae"
+    },
+    {
+      "step": 7,
+      "action": 6,
+      "pos": [
+        9.0,
+        0.5,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "014512e750c59fb4335a32554782e273ec0f57c3c12cf987fb4cb7ef238e9aae"
+    },
+    {
+      "step": 8,
+      "action": 0,
+      "pos": [
+        9.0,
+        0.5,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "014512e750c59fb4335a32554782e273ec0f57c3c12cf987fb4cb7ef238e9aae"
+    },
+    {
+      "step": 9,
+      "action": 3,
+      "pos": [
+        9.0,
+        0.5,
+        0.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "014512e750c59fb4335a32554782e273ec0f57c3c12cf987fb4cb7ef238e9aae"
+    },
+    {
+      "step": 10,
+      "action": 4,
+      "pos": [
+        10.0,
+        1.5,
+        0.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5ca6acd06d2a383d19df31b48460679bd2aca14d5bfda4222dc81dea8c1c053b"
+    },
+    {
+      "step": 11,
+      "action": 1,
+      "pos": [
+        10.0,
+        1.5,
+        1.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d54d80a3d1178b6a6e1c499c97906ff715b4914b22a971452324acfe5e278bff"
+    },
+    {
+      "step": 12,
+      "action": 2,
+      "pos": [
+        10.0,
+        0.5,
+        1.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ee24c7cbf709e0742d435be3b1e7ede43bf5c0ae370c4028fa58aa07d0b274b2"
+    },
+    {
+      "step": 13,
+      "action": 4,
+      "pos": [
+        11.0,
+        1.5,
+        3.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b15006741a5621ce74e894db9fb1ce7862500ae8fb126113bb143d59b541f3d9"
+    },
+    {
+      "step": 14,
+      "action": 5,
+      "pos": [
+        10.0,
+        0.5,
+        1.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ee24c7cbf709e0742d435be3b1e7ede43bf5c0ae370c4028fa58aa07d0b274b2"
+    },
+    {
+      "step": 15,
+      "action": 4,
+      "pos": [
+        11.0,
+        1.5,
+        3.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b15006741a5621ce74e894db9fb1ce7862500ae8fb126113bb143d59b541f3d9"
+    },
+    {
+      "step": 16,
+      "action": 1,
+      "pos": [
+        11.0,
+        1.5,
+        4.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "3ee1d0d18aea01ac11719d227bb5530e31abdb44b9115b15a91a853571aedc73"
+    },
+    {
+      "step": 17,
+      "action": 4,
+      "pos": [
+        12.0,
+        3.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d246546fb178bdcce21d4151582460b04268460686b67ae3657d448934aaab68"
+    },
+    {
+      "step": 18,
+      "action": 6,
+      "pos": [
+        12.0,
+        3.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d246546fb178bdcce21d4151582460b04268460686b67ae3657d448934aaab68"
+    },
+    {
+      "step": 19,
+      "action": 1,
+      "pos": [
+        12.0,
+        3.5,
+        10.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f127ab11c6ee99b9b270c1863608cc2c4cd071373fad220a52c7b7a6ee9d68a7"
+    },
+    {
+      "step": 20,
+      "action": 3,
+      "pos": [
+        12.0,
+        4.5,
+        10.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "3dc4945f4b9a0d9e1aa269a382b55bedc8156e6b76cb36ca88c9c7d76ec2bd8e"
+    },
+    {
+      "step": 21,
+      "action": 2,
+      "pos": [
+        12.0,
+        3.5,
+        10.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f127ab11c6ee99b9b270c1863608cc2c4cd071373fad220a52c7b7a6ee9d68a7"
+    },
+    {
+      "step": 22,
+      "action": 6,
+      "pos": [
+        12.0,
+        3.5,
+        10.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f127ab11c6ee99b9b270c1863608cc2c4cd071373fad220a52c7b7a6ee9d68a7"
+    },
+    {
+      "step": 23,
+      "action": 0,
+      "pos": [
+        12.0,
+        3.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d246546fb178bdcce21d4151582460b04268460686b67ae3657d448934aaab68"
+    },
+    {
+      "step": 24,
+      "action": 3,
+      "pos": [
+        12.0,
+        4.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ba6b437fad6a0b615b22d35b2c954e6d601b3c90b870e5abddb3b48d30f0c39e"
+    },
+    {
+      "step": 25,
+      "action": 6,
+      "pos": [
+        12.0,
+        4.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ba6b437fad6a0b615b22d35b2c954e6d601b3c90b870e5abddb3b48d30f0c39e"
+    },
+    {
+      "step": 26,
+      "action": 3,
+      "pos": [
+        12.0,
+        5.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b918132558e0fe81b68a084228e730cab9b09592cca17ce6ca24e046bdd39f3e"
+    },
+    {
+      "step": 27,
+      "action": 0,
+      "pos": [
+        12.0,
+        5.5,
+        8.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "fe4e7abf226614453b1628d529f344952bc0a9fdab40daed0db90da1c40e68d5"
+    },
+    {
+      "step": 28,
+      "action": 5,
+      "pos": [
+        11.0,
+        2.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f77648c46351330edb1ce4149ff140e85cb650a8f421bdc3b95f4c4fe3a60dbf"
+    },
+    {
+      "step": 29,
+      "action": 6,
+      "pos": [
+        11.0,
+        2.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f77648c46351330edb1ce4149ff140e85cb650a8f421bdc3b95f4c4fe3a60dbf"
+    },
+    {
+      "step": 30,
+      "action": 6,
+      "pos": [
+        11.0,
+        2.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f77648c46351330edb1ce4149ff140e85cb650a8f421bdc3b95f4c4fe3a60dbf"
+    },
+    {
+      "step": 31,
+      "action": 6,
+      "pos": [
+        11.0,
+        2.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f77648c46351330edb1ce4149ff140e85cb650a8f421bdc3b95f4c4fe3a60dbf"
+    },
+    {
+      "step": 32,
+      "action": 2,
+      "pos": [
+        11.0,
+        1.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "96906ecf42a025aeff3441366cd55b3ca2c1760686c0976ca01662d612afceba"
+    },
+    {
+      "step": 33,
+      "action": 5,
+      "pos": [
+        10.0,
+        0.5,
+        1.75
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "63cd3b6f5ba277bce7bd855d7a5d2162d3722db0b4fd8f9c93639d76b48bc155"
+    },
+    {
+      "step": 34,
+      "action": 6,
+      "pos": [
+        10.0,
+        0.5,
+        1.75
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "63cd3b6f5ba277bce7bd855d7a5d2162d3722db0b4fd8f9c93639d76b48bc155"
+    },
+    {
+      "step": 35,
+      "action": 4,
+      "pos": [
+        11.0,
+        1.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "96906ecf42a025aeff3441366cd55b3ca2c1760686c0976ca01662d612afceba"
+    },
+    {
+      "step": 36,
+      "action": 6,
+      "pos": [
+        11.0,
+        1.5,
+        4.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "96906ecf42a025aeff3441366cd55b3ca2c1760686c0976ca01662d612afceba"
+    },
+    {
+      "step": 37,
+      "action": 4,
+      "pos": [
+        12.0,
+        3.5,
+        8.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "46919e65277f9a5ab77b5d5a90121536b3422530e2b02a2cdbb0c8fd70ab1b78"
+    },
+    {
+      "step": 38,
+      "action": 1,
+      "pos": [
+        12.0,
+        3.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d246546fb178bdcce21d4151582460b04268460686b67ae3657d448934aaab68"
+    },
+    {
+      "step": 39,
+      "action": 3,
+      "pos": [
+        12.0,
+        4.5,
+        9.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ba6b437fad6a0b615b22d35b2c954e6d601b3c90b870e5abddb3b48d30f0c39e"
+    },
+    {
+      "step": 40,
+      "action": 4,
+      "pos": [
+        13.0,
+        9.5,
+        19.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "18dde6dfb0d5d53a677d5ced1d9174b82f61f2bc2b616f464286884ff2fbb2ca"
+    },
+    {
+      "step": 41,
+      "action": 2,
+      "pos": [
+        13.0,
+        8.5,
+        19.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a19321b309963d5ca0efbb934a27b26c70a56122192c3e704c68f844122d54d5"
+    },
+    {
+      "step": 42,
+      "action": 4,
+      "pos": [
+        14.0,
+        17.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "32c685583a3d9d53e15ddb086d69250d8e1bdd480aa9a70ccf47c9a81d6b536a"
+    },
+    {
+      "step": 43,
+      "action": 2,
+      "pos": [
+        14.0,
+        16.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "9ddefa94e3fec7168d240b1dfff8186fe565954cd8ac3e08664cfde58360557b"
+    },
+    {
+      "step": 44,
+      "action": 6,
+      "pos": [
+        14.0,
+        16.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "9ddefa94e3fec7168d240b1dfff8186fe565954cd8ac3e08664cfde58360557b"
+    },
+    {
+      "step": 45,
+      "action": 1,
+      "pos": [
+        14.0,
+        16.5,
+        40.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "6935bbda14e5ed9be9674b2bc4087042e647bb787b72d02ef1dc3e583bbd6757"
+    },
+    {
+      "step": 46,
+      "action": 4,
+      "pos": [
+        15.0,
+        33.5,
+        81.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d282af7bc6e500bd50a24c0c8e549bb0de63dd80fa5707f204f032a304b71d76"
+    },
+    {
+      "step": 47,
+      "action": 0,
+      "pos": [
+        15.0,
+        33.5,
+        80.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "115a71502a7bfa0ee1830396d79986e47661a2e8918bc7a1da4cddadf763d208"
+    },
+    {
+      "step": 48,
+      "action": 0,
+      "pos": [
+        15.0,
+        33.5,
+        79.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "1e4d2ac038fd7566d6733a313a6d05e47938d961a87ce0bf048e04c351019c70"
+    },
+    {
+      "step": 49,
+      "action": 3,
+      "pos": [
+        15.0,
+        34.5,
+        79.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5bf6ee7b735bf46892ddf3b102be56b9400b9dfb614e2177de92907a6a56a569"
+    },
+    {
+      "step": 50,
+      "action": 3,
+      "pos": [
+        15.0,
+        35.5,
+        79.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "93455ba4e2239ec5b4c19f3861736f1e05f626bc3719b14e8db107e41368548d"
+    },
+    {
+      "step": 51,
+      "action": 3,
+      "pos": [
+        15.0,
+        36.5,
+        79.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "8382a949d7516068bd3595cbd3305380158afde203ec4cf978674b2739ca054b"
+    },
+    {
+      "step": 52,
+      "action": 3,
+      "pos": [
+        15.0,
+        37.5,
+        79.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "64aac8108a5a68c80df6eb81c46b90986fb246e899a6164353b2f7eba6cc7cb8"
+    },
+    {
+      "step": 53,
+      "action": 5,
+      "pos": [
+        14.0,
+        18.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a1c4bfc23ecf677da452bbe69d90a19d13f40b5cf76d76c6f38e0b29e3b9f06a"
+    },
+    {
+      "step": 54,
+      "action": 3,
+      "pos": [
+        14.0,
+        19.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "e7c7dd4399af4422e65bc30edcc68262528ee33fd505683574d649d600cfd6bd"
+    },
+    {
+      "step": 55,
+      "action": 2,
+      "pos": [
+        14.0,
+        18.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a1c4bfc23ecf677da452bbe69d90a19d13f40b5cf76d76c6f38e0b29e3b9f06a"
+    },
+    {
+      "step": 56,
+      "action": 6,
+      "pos": [
+        14.0,
+        18.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a1c4bfc23ecf677da452bbe69d90a19d13f40b5cf76d76c6f38e0b29e3b9f06a"
+    },
+    {
+      "step": 57,
+      "action": 6,
+      "pos": [
+        14.0,
+        18.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a1c4bfc23ecf677da452bbe69d90a19d13f40b5cf76d76c6f38e0b29e3b9f06a"
+    },
+    {
+      "step": 58,
+      "action": 2,
+      "pos": [
+        14.0,
+        17.5,
+        39.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "32c685583a3d9d53e15ddb086d69250d8e1bdd480aa9a70ccf47c9a81d6b536a"
+    },
+    {
+      "step": 59,
+      "action": 1,
+      "pos": [
+        14.0,
+        17.5,
+        40.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ab3bcf8ad3df33cf53089b41473da3c2bd71de977a518b2072c3625fd9bb1398"
+    },
+    {
+      "step": 60,
+      "action": 1,
+      "pos": [
+        14.0,
+        17.5,
+        41.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "856b6eec430114e3923ced64694df6a231eddf7ee4140940218ea0533761faff"
+    },
+    {
+      "step": 61,
+      "action": 1,
+      "pos": [
+        14.0,
+        17.5,
+        42.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f1aee90bb1b6fea73d4eb78a899402d6bff501fc8afaf36f0dfc8e4fa0fe6749"
+    },
+    {
+      "step": 62,
+      "action": 3,
+      "pos": [
+        14.0,
+        18.5,
+        42.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "453308e67ca137752515522e32d0a1c3de9d94109b333c22d2ff88071cd1e646"
+    },
+    {
+      "step": 63,
+      "action": 4,
+      "pos": [
+        15.0,
+        37.5,
+        85.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7a6fc9b6407c451d79f3ca808d399b4b0c8be40782406768027e00a8b83995e6"
+    },
+    {
+      "step": 64,
+      "action": 4,
+      "pos": [
+        16.0,
+        75.5,
+        171.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "95484782ef0290b162b94c47db7a93def96b9a00bde4267a4fca52dd31332271"
+    },
+    {
+      "step": 65,
+      "action": 6,
+      "pos": [
+        16.0,
+        75.5,
+        171.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "95484782ef0290b162b94c47db7a93def96b9a00bde4267a4fca52dd31332271"
+    },
+    {
+      "step": 66,
+      "action": 6,
+      "pos": [
+        16.0,
+        75.5,
+        171.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "95484782ef0290b162b94c47db7a93def96b9a00bde4267a4fca52dd31332271"
+    },
+    {
+      "step": 67,
+      "action": 3,
+      "pos": [
+        16.0,
+        76.5,
+        171.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "6e8aecac0e3dfa92f638e6127a7f6fc67b1755cfbc99a3a4ff17b8a1c62fe872"
+    },
+    {
+      "step": 68,
+      "action": 4,
+      "pos": [
+        17.0,
+        153.5,
+        343.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f7ddf96268e9812c16173d0694813aae3cac498b0d0923980ece49cbfd1e4fa8"
+    },
+    {
+      "step": 69,
+      "action": 0,
+      "pos": [
+        17.0,
+        153.5,
+        342.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "616597e0f315aef2b0f6383136f5ee18395ef582ca5587d85cd18da3e8343aba"
+    },
+    {
+      "step": 70,
+      "action": 1,
+      "pos": [
+        17.0,
+        153.5,
+        343.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f7ddf96268e9812c16173d0694813aae3cac498b0d0923980ece49cbfd1e4fa8"
+    },
+    {
+      "step": 71,
+      "action": 6,
+      "pos": [
+        17.0,
+        153.5,
+        343.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f7ddf96268e9812c16173d0694813aae3cac498b0d0923980ece49cbfd1e4fa8"
+    },
+    {
+      "step": 72,
+      "action": 6,
+      "pos": [
+        17.0,
+        153.5,
+        343.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f7ddf96268e9812c16173d0694813aae3cac498b0d0923980ece49cbfd1e4fa8"
+    },
+    {
+      "step": 73,
+      "action": 0,
+      "pos": [
+        17.0,
+        153.5,
+        342.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "616597e0f315aef2b0f6383136f5ee18395ef582ca5587d85cd18da3e8343aba"
+    },
+    {
+      "step": 74,
+      "action": 3,
+      "pos": [
+        17.0,
+        154.5,
+        342.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "4c40e4816a59c52d9794f60fb96cef9c48ce5ed8c6a38c608522b81f53f8e2ab"
+    },
+    {
+      "step": 75,
+      "action": 3,
+      "pos": [
+        17.0,
+        155.5,
+        342.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "521372cadad655ef8eb98bd9e746bd3353c79ed0396198e3515da27d557f5b4e"
+    },
+    {
+      "step": 76,
+      "action": 4,
+      "pos": [
+        18.0,
+        311.5,
+        685.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ec42b3f2918cb9640ad187327173103c77610706b645717d44976650b8bf9aa2"
+    },
+    {
+      "step": 77,
+      "action": 0,
+      "pos": [
+        18.0,
+        311.5,
+        684.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "15c9dedc3b0f2a09add51837ee07cbaabd49247141ef5ee2d5efd729df21db3f"
+    },
+    {
+      "step": 78,
+      "action": 3,
+      "pos": [
+        18.0,
+        312.5,
+        684.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "bcc0ba7d81ca8a8d53069f3b665785bd3d6b93b51481e93940ab298d29e02eef"
+    },
+    {
+      "step": 79,
+      "action": 2,
+      "pos": [
+        18.0,
+        311.5,
+        684.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "15c9dedc3b0f2a09add51837ee07cbaabd49247141ef5ee2d5efd729df21db3f"
+    },
+    {
+      "step": 80,
+      "action": 1,
+      "pos": [
+        18.0,
+        311.5,
+        685.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ec42b3f2918cb9640ad187327173103c77610706b645717d44976650b8bf9aa2"
+    },
+    {
+      "step": 81,
+      "action": 5,
+      "pos": [
+        17.0,
+        155.5,
+        342.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "521372cadad655ef8eb98bd9e746bd3353c79ed0396198e3515da27d557f5b4e"
+    },
+    {
+      "step": 82,
+      "action": 4,
+      "pos": [
+        18.0,
+        311.5,
+        685.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ec42b3f2918cb9640ad187327173103c77610706b645717d44976650b8bf9aa2"
+    },
+    {
+      "step": 83,
+      "action": 1,
+      "pos": [
+        18.0,
+        311.5,
+        686.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "fc2badc36ff4b09d8d9c30e684fb6b31aa8cef82d401732602fa3c465cf3200c"
+    },
+    {
+      "step": 84,
+      "action": 5,
+      "pos": [
+        17.0,
+        155.5,
+        343.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f29195b875928ccadb260ef7ec8688f32b0ee16eda9a583cc703a1ea6f584d1f"
+    },
+    {
+      "step": 85,
+      "action": 3,
+      "pos": [
+        17.0,
+        156.5,
+        343.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b275cd479b7a478622ec57ee4b7b8b44b480d9c6417d5de76abdb0ef8bc84160"
+    },
+    {
+      "step": 86,
+      "action": 1,
+      "pos": [
+        17.0,
+        156.5,
+        344.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "e38c4876bc70a4c8472c9a2db2fa039a19bc5ee9505519667a97add856a23b85"
+    },
+    {
+      "step": 87,
+      "action": 4,
+      "pos": [
+        18.0,
+        313.5,
+        688.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "221765f4c2002c0ba18b0724e4a29a067fe912106f0a188b812dab460bf126c0"
+    },
+    {
+      "step": 88,
+      "action": 3,
+      "pos": [
+        18.0,
+        314.5,
+        688.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "85d403a1c1176bf37dde8755ef368030fe56180d1de9d076bc7171d5cfabc73a"
+    },
+    {
+      "step": 89,
+      "action": 3,
+      "pos": [
+        18.0,
+        315.5,
+        688.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a07546138412905b89fff26b86e7c44559fdb2a500febb7a709a3bdce1f7a139"
+    },
+    {
+      "step": 90,
+      "action": 2,
+      "pos": [
+        18.0,
+        314.5,
+        688.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "85d403a1c1176bf37dde8755ef368030fe56180d1de9d076bc7171d5cfabc73a"
+    },
+    {
+      "step": 91,
+      "action": 6,
+      "pos": [
+        18.0,
+        314.5,
+        688.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "85d403a1c1176bf37dde8755ef368030fe56180d1de9d076bc7171d5cfabc73a"
+    },
+    {
+      "step": 92,
+      "action": 1,
+      "pos": [
+        18.0,
+        314.5,
+        689.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "e5855e014b286250b0be236e4af05e18b671aec1368875edb4a80858334fdf5d"
+    },
+    {
+      "step": 93,
+      "action": 6,
+      "pos": [
+        18.0,
+        314.5,
+        689.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "e5855e014b286250b0be236e4af05e18b671aec1368875edb4a80858334fdf5d"
+    },
+    {
+      "step": 94,
+      "action": 1,
+      "pos": [
+        18.0,
+        314.5,
+        690.5
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "04d01b404a7512cb9a9ca853f25432d0a00ef56be5b3e4d3c57245e6f3421d20"
+    },
+    {
+      "step": 95,
+      "action": 5,
+      "pos": [
+        17.0,
+        157.0,
+        345.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5e08215352d390a11392ffcdb68b4f4bd9fb77084593ba29d770924a3fda2de8"
+    },
+    {
+      "step": 96,
+      "action": 6,
+      "pos": [
+        17.0,
+        157.0,
+        345.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5e08215352d390a11392ffcdb68b4f4bd9fb77084593ba29d770924a3fda2de8"
+    },
+    {
+      "step": 97,
+      "action": 0,
+      "pos": [
+        17.0,
+        157.0,
+        344.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d03496781d787ef1eb654ef5f159fa017eb12ca5f2301d0257adce6255648cfb"
+    },
+    {
+      "step": 98,
+      "action": 6,
+      "pos": [
+        17.0,
+        157.0,
+        344.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d03496781d787ef1eb654ef5f159fa017eb12ca5f2301d0257adce6255648cfb"
+    },
+    {
+      "step": 99,
+      "action": 0,
+      "pos": [
+        17.0,
+        157.0,
+        343.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "fa8838afcbd0c707c8a22f7c1cae687acf634d561f983f64804b90bd2b302a48"
+    },
+    {
+      "step": 100,
+      "action": 2,
+      "pos": [
+        17.0,
+        156.0,
+        343.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5d5ff492dfb726d7c13ac67e54838abce73b7e4ed61abe277fe007e500c8918b"
+    },
+    {
+      "step": 101,
+      "action": 3,
+      "pos": [
+        17.0,
+        157.0,
+        343.0
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "fa8838afcbd0c707c8a22f7c1cae687acf634d561f983f64804b90bd2b302a48"
+    },
+    {
+      "step": 102,
+      "action": 5,
+      "pos": [
+        16.0,
+        78.25,
+        171.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "813fc9ca19fde982c6f65a941fb99aa7e867fab553445c6b76a9bd43852f5c8b"
+    },
+    {
+      "step": 103,
+      "action": 1,
+      "pos": [
+        16.0,
+        78.25,
+        172.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "0f04410844c2a888a6d5141bb8ffe838c90759d0742b6566ea7ac4209ce89b3a"
+    },
+    {
+      "step": 104,
+      "action": 0,
+      "pos": [
+        16.0,
+        78.25,
+        171.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "813fc9ca19fde982c6f65a941fb99aa7e867fab553445c6b76a9bd43852f5c8b"
+    },
+    {
+      "step": 105,
+      "action": 2,
+      "pos": [
+        16.0,
+        77.25,
+        171.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5b6c1e14709487edf500aee561da61fa85c3266ec26e097625eb8f46b837c53a"
+    },
+    {
+      "step": 106,
+      "action": 6,
+      "pos": [
+        16.0,
+        77.25,
+        171.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5b6c1e14709487edf500aee561da61fa85c3266ec26e097625eb8f46b837c53a"
+    },
+    {
+      "step": 107,
+      "action": 2,
+      "pos": [
+        16.0,
+        76.25,
+        171.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "4285835e6210440b7f34a7027baf2408abb11e8d133c4437eb1403be156f7b2d"
+    },
+    {
+      "step": 108,
+      "action": 3,
+      "pos": [
+        16.0,
+        77.25,
+        171.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5b6c1e14709487edf500aee561da61fa85c3266ec26e097625eb8f46b837c53a"
+    },
+    {
+      "step": 109,
+      "action": 0,
+      "pos": [
+        16.0,
+        77.25,
+        170.25
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "c4442cf7a6f4f6889cc01ea16bb83a5f1869cea5f99beae2f6e9f6976a2f9be0"
+    },
+    {
+      "step": 110,
+      "action": 5,
+      "pos": [
+        15.0,
+        38.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "057a300f1916d4b571b6706f88358ce739c1a883aaaac773f6938b47758056de"
+    },
+    {
+      "step": 111,
+      "action": 6,
+      "pos": [
+        15.0,
+        38.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "057a300f1916d4b571b6706f88358ce739c1a883aaaac773f6938b47758056de"
+    },
+    {
+      "step": 112,
+      "action": 1,
+      "pos": [
+        15.0,
+        38.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "786a4dee21743c6538438a350dbdb459a7979ac2d58969fe28c9ba115932087a"
+    },
+    {
+      "step": 113,
+      "action": 5,
+      "pos": [
+        14.0,
+        18.94,
+        42.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "44abe0d917fc8363f0ff42242a84579c47d122430af03ce9ea76419176fc82c0"
+    },
+    {
+      "step": 114,
+      "action": 2,
+      "pos": [
+        14.0,
+        17.94,
+        42.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "81a11cba486f44ee4d3621854cd1f6c3fe6d5750587de41c3d749933efce39e4"
+    },
+    {
+      "step": 115,
+      "action": 2,
+      "pos": [
+        14.0,
+        16.94,
+        42.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "3ed6b03fbbf521b870ec3bf87bb085597b22bc805e61d2599725f1b69caa4c91"
+    },
+    {
+      "step": 116,
+      "action": 2,
+      "pos": [
+        14.0,
+        15.94,
+        42.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "eb92a8fee90090529aad9863c0c936021630320d5abde78188ba6c832f3d3a8e"
+    },
+    {
+      "step": 117,
+      "action": 1,
+      "pos": [
+        14.0,
+        15.94,
+        43.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "662a10de3400650193976794d5d6eec7dd26d81797e275d08965ea1f60e12b8a"
+    },
+    {
+      "step": 118,
+      "action": 6,
+      "pos": [
+        14.0,
+        15.94,
+        43.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "662a10de3400650193976794d5d6eec7dd26d81797e275d08965ea1f60e12b8a"
+    },
+    {
+      "step": 119,
+      "action": 0,
+      "pos": [
+        14.0,
+        15.94,
+        42.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "eb92a8fee90090529aad9863c0c936021630320d5abde78188ba6c832f3d3a8e"
+    },
+    {
+      "step": 120,
+      "action": 3,
+      "pos": [
+        14.0,
+        16.94,
+        42.69
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "3ed6b03fbbf521b870ec3bf87bb085597b22bc805e61d2599725f1b69caa4c91"
+    },
+    {
+      "step": 121,
+      "action": 4,
+      "pos": [
+        15.0,
+        34.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5837267f5504fd622636c6e073fd077a14d26b0841e7817f5c6d571163f705fc"
+    },
+    {
+      "step": 122,
+      "action": 3,
+      "pos": [
+        15.0,
+        35.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b21865ac76a9684610e99701fcb2cf8b47a36d4a3e31d1b442236c11f29151b2"
+    },
+    {
+      "step": 123,
+      "action": 0,
+      "pos": [
+        15.0,
+        35.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7b6a5c0fef8ae7cab500b36c8203d2522dc363cbaa1b0d48c17dc9feb92883ee"
+    },
+    {
+      "step": 124,
+      "action": 6,
+      "pos": [
+        15.0,
+        35.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7b6a5c0fef8ae7cab500b36c8203d2522dc363cbaa1b0d48c17dc9feb92883ee"
+    },
+    {
+      "step": 125,
+      "action": 6,
+      "pos": [
+        15.0,
+        35.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7b6a5c0fef8ae7cab500b36c8203d2522dc363cbaa1b0d48c17dc9feb92883ee"
+    },
+    {
+      "step": 126,
+      "action": 6,
+      "pos": [
+        15.0,
+        35.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7b6a5c0fef8ae7cab500b36c8203d2522dc363cbaa1b0d48c17dc9feb92883ee"
+    },
+    {
+      "step": 127,
+      "action": 1,
+      "pos": [
+        15.0,
+        35.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b21865ac76a9684610e99701fcb2cf8b47a36d4a3e31d1b442236c11f29151b2"
+    },
+    {
+      "step": 128,
+      "action": 2,
+      "pos": [
+        15.0,
+        34.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "5837267f5504fd622636c6e073fd077a14d26b0841e7817f5c6d571163f705fc"
+    },
+    {
+      "step": 129,
+      "action": 2,
+      "pos": [
+        15.0,
+        33.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "e741b9f64fa36c59fbdc49d49b9700301d19232b1ac6360198b88044cfa11878"
+    },
+    {
+      "step": 130,
+      "action": 2,
+      "pos": [
+        15.0,
+        32.38,
+        85.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "cd17b357f7ab771c6f56d4aa4668a2016568ce40896751af7fb13024b191f1e4"
+    },
+    {
+      "step": 131,
+      "action": 0,
+      "pos": [
+        15.0,
+        32.38,
+        84.88
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a443503f3566b427eddc1432dcb34d22c09188fb3638ae249830f6a4b5da3a1f"
+    },
+    {
+      "step": 132,
+      "action": 5,
+      "pos": [
+        14.0,
+        15.94,
+        42.19
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "c121275f3d257b5ba8d6b97c28cd74ddd8c7cd315577706cbbf258e607214454"
+    },
+    {
+      "step": 133,
+      "action": 5,
+      "pos": [
+        13.0,
+        7.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "0e76c580a6011e4d9fc13d46680605eaa745deeefdcced629a9206f28b764c86"
+    },
+    {
+      "step": 134,
+      "action": 0,
+      "pos": [
+        13.0,
+        7.72,
+        19.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "215bb4cc2e645bc7d6c33b7456f606291ff955bb5684118fd8f4d74901058477"
+    },
+    {
+      "step": 135,
+      "action": 1,
+      "pos": [
+        13.0,
+        7.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "0e76c580a6011e4d9fc13d46680605eaa745deeefdcced629a9206f28b764c86"
+    },
+    {
+      "step": 136,
+      "action": 2,
+      "pos": [
+        13.0,
+        6.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "aba5a8a54c9c1d90506e13a76a63477a7d5c206ac1fcd8593420bcb776b2a8fe"
+    },
+    {
+      "step": 137,
+      "action": 6,
+      "pos": [
+        13.0,
+        6.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "aba5a8a54c9c1d90506e13a76a63477a7d5c206ac1fcd8593420bcb776b2a8fe"
+    },
+    {
+      "step": 138,
+      "action": 6,
+      "pos": [
+        13.0,
+        6.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "aba5a8a54c9c1d90506e13a76a63477a7d5c206ac1fcd8593420bcb776b2a8fe"
+    },
+    {
+      "step": 139,
+      "action": 0,
+      "pos": [
+        13.0,
+        6.72,
+        19.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b1f84197f7d025702f089fc5b524d41602a5706003b719c4ec9af3cc59d4bc06"
+    },
+    {
+      "step": 140,
+      "action": 6,
+      "pos": [
+        13.0,
+        6.72,
+        19.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b1f84197f7d025702f089fc5b524d41602a5706003b719c4ec9af3cc59d4bc06"
+    },
+    {
+      "step": 141,
+      "action": 2,
+      "pos": [
+        13.0,
+        5.72,
+        19.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "40988c82399552a2e2f84753cfd33c4b42d9bd39e663c8812ed445aeae8b9852"
+    },
+    {
+      "step": 142,
+      "action": 1,
+      "pos": [
+        13.0,
+        5.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "2afbf59ec94461b6c795a802bab99bc6514fc9d48cd1aa2106c0e90489d78db3"
+    },
+    {
+      "step": 143,
+      "action": 6,
+      "pos": [
+        13.0,
+        5.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "2afbf59ec94461b6c795a802bab99bc6514fc9d48cd1aa2106c0e90489d78db3"
+    },
+    {
+      "step": 144,
+      "action": 0,
+      "pos": [
+        13.0,
+        5.72,
+        19.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "40988c82399552a2e2f84753cfd33c4b42d9bd39e663c8812ed445aeae8b9852"
+    },
+    {
+      "step": 145,
+      "action": 0,
+      "pos": [
+        13.0,
+        5.72,
+        18.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b76337f2817f7268af9d445cc19164c967f5d96129a0aca3581968a13b970e97"
+    },
+    {
+      "step": 146,
+      "action": 5,
+      "pos": [
+        12.0,
+        2.61,
+        9.17
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "c930c782d7ebf9f0fa3db018d66f2cd2c81850770eaa8d38729693259528335f"
+    },
+    {
+      "step": 147,
+      "action": 1,
+      "pos": [
+        12.0,
+        2.61,
+        10.17
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "833b1377457e4d7c56b827ff1c8820c34bca93540350cd5372c15560164a8bfa"
+    },
+    {
+      "step": 148,
+      "action": 4,
+      "pos": [
+        13.0,
+        5.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "2afbf59ec94461b6c795a802bab99bc6514fc9d48cd1aa2106c0e90489d78db3"
+    },
+    {
+      "step": 149,
+      "action": 2,
+      "pos": [
+        13.0,
+        4.72,
+        20.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "d77c9a7964959ee15abfc06dfbecf98c0dbc4a0f9a6aff1271032be5a1f3b27b"
+    },
+    {
+      "step": 150,
+      "action": 1,
+      "pos": [
+        13.0,
+        4.72,
+        21.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "71fa5a6b54ee68b26c1fed1aa8b71fbdbe30982537f87075d5e3e61fee0ebfbc"
+    },
+    {
+      "step": 151,
+      "action": 2,
+      "pos": [
+        13.0,
+        3.72,
+        21.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7e7e875708f16a93a6223d150f1852bbceaf1b455dd30f223454d689316218ce"
+    },
+    {
+      "step": 152,
+      "action": 3,
+      "pos": [
+        13.0,
+        4.72,
+        21.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "71fa5a6b54ee68b26c1fed1aa8b71fbdbe30982537f87075d5e3e61fee0ebfbc"
+    },
+    {
+      "step": 153,
+      "action": 1,
+      "pos": [
+        13.0,
+        4.72,
+        22.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "c53023d342d452371671cca63819b45e86ad9b0f2b0e20482c62a6e748cae007"
+    },
+    {
+      "step": 154,
+      "action": 0,
+      "pos": [
+        13.0,
+        4.72,
+        21.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "71fa5a6b54ee68b26c1fed1aa8b71fbdbe30982537f87075d5e3e61fee0ebfbc"
+    },
+    {
+      "step": 155,
+      "action": 6,
+      "pos": [
+        13.0,
+        4.72,
+        21.84
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "71fa5a6b54ee68b26c1fed1aa8b71fbdbe30982537f87075d5e3e61fee0ebfbc"
+    },
+    {
+      "step": 156,
+      "action": 4,
+      "pos": [
+        14.0,
+        9.94,
+        44.18
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "4528daa13a0caf5e8082f1cb8d10cbd0969f2a613710d0f538407a950704043e"
+    },
+    {
+      "step": 157,
+      "action": 2,
+      "pos": [
+        14.0,
+        8.94,
+        44.18
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b1df72336296513465f89a3e12fb25914c781ba0fd5ed107970bd047ff35c103"
+    },
+    {
+      "step": 158,
+      "action": 3,
+      "pos": [
+        14.0,
+        9.94,
+        44.18
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "4528daa13a0caf5e8082f1cb8d10cbd0969f2a613710d0f538407a950704043e"
+    },
+    {
+      "step": 159,
+      "action": 6,
+      "pos": [
+        14.0,
+        9.94,
+        44.18
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "4528daa13a0caf5e8082f1cb8d10cbd0969f2a613710d0f538407a950704043e"
+    },
+    {
+      "step": 160,
+      "action": 4,
+      "pos": [
+        15.0,
+        20.38,
+        88.86
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "23ceabddc986b985c2cdae621f9d1f1044513fed572304cc4a7072ea124f8580"
+    },
+    {
+      "step": 161,
+      "action": 4,
+      "pos": [
+        16.0,
+        41.26,
+        178.22
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "36f3fc133b336120ffe30e367649ce1aa7e5a120cf0a6175682881bf8511036a"
+    },
+    {
+      "step": 162,
+      "action": 0,
+      "pos": [
+        16.0,
+        41.26,
+        177.22
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "850372e811629843638e381c23d189b52d4511ab7e6ca03f08eb504232b71a8d"
+    },
+    {
+      "step": 163,
+      "action": 0,
+      "pos": [
+        16.0,
+        41.26,
+        176.22
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "4dc276ba39ec75cd3b3139c2a032ea8f51559176724888c6ae2f37db3ab90df0"
+    },
+    {
+      "step": 164,
+      "action": 4,
+      "pos": [
+        17.0,
+        83.02,
+        352.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "c2f7dafd07ef1269add43d766b143ef4f74c24b52be52c6cb7ee7edfde99d57b"
+    },
+    {
+      "step": 165,
+      "action": 4,
+      "pos": [
+        18.0,
+        166.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "0c50b5f8cae595ec379008b03cdf2d2b85b2f66378925779ba5904c6f6e3bdff"
+    },
+    {
+      "step": 166,
+      "action": 2,
+      "pos": [
+        18.0,
+        165.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a4237ce7a1e53cb33c0fa6bd96c79bc144775391b2b5bbffe72a039540c7fb5e"
+    },
+    {
+      "step": 167,
+      "action": 3,
+      "pos": [
+        18.0,
+        166.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "0c50b5f8cae595ec379008b03cdf2d2b85b2f66378925779ba5904c6f6e3bdff"
+    },
+    {
+      "step": 168,
+      "action": 3,
+      "pos": [
+        18.0,
+        167.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "00bb86437f5883f45bd1b1dfc258cfaec31896b344b31e9735b2ffa1c9169c79"
+    },
+    {
+      "step": 169,
+      "action": 5,
+      "pos": [
+        17.0,
+        83.52,
+        352.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b4a11c1c53fa4d54ca3243d6a65237086bccad061b6e0036340e988c5eec557b"
+    },
+    {
+      "step": 170,
+      "action": 2,
+      "pos": [
+        17.0,
+        82.52,
+        352.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "7ab662fe4a1c2102eb23346389817c90a282644424b1c98343d9ab6c7f844f8c"
+    },
+    {
+      "step": 171,
+      "action": 3,
+      "pos": [
+        17.0,
+        83.52,
+        352.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b4a11c1c53fa4d54ca3243d6a65237086bccad061b6e0036340e988c5eec557b"
+    },
+    {
+      "step": 172,
+      "action": 4,
+      "pos": [
+        18.0,
+        167.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "00bb86437f5883f45bd1b1dfc258cfaec31896b344b31e9735b2ffa1c9169c79"
+    },
+    {
+      "step": 173,
+      "action": 5,
+      "pos": [
+        17.0,
+        83.52,
+        352.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b4a11c1c53fa4d54ca3243d6a65237086bccad061b6e0036340e988c5eec557b"
+    },
+    {
+      "step": 174,
+      "action": 3,
+      "pos": [
+        17.0,
+        84.52,
+        352.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "05dedc782691b8387d360e9a593f98bbe4ab9d2600565b13de85f7d5098be40b"
+    },
+    {
+      "step": 175,
+      "action": 4,
+      "pos": [
+        18.0,
+        169.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "970e76bf7c1cdac1cb70e0c09d3474f39f099c3877a6a98ff97c5b7fd869fc60"
+    },
+    {
+      "step": 176,
+      "action": 4,
+      "pos": [
+        18.0,
+        169.54,
+        706.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "970e76bf7c1cdac1cb70e0c09d3474f39f099c3877a6a98ff97c5b7fd869fc60"
+    },
+    {
+      "step": 177,
+      "action": 0,
+      "pos": [
+        18.0,
+        169.54,
+        705.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "54c6e44bef7308d3de5235b9814295d65bf35a20ef7d94b690700ef5a25cfdaa"
+    },
+    {
+      "step": 178,
+      "action": 0,
+      "pos": [
+        18.0,
+        169.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "a93dab1d0b3cd3dfee7d5c3666ad164e5897b2d094fe5e0eb5419881c865c90a"
+    },
+    {
+      "step": 179,
+      "action": 2,
+      "pos": [
+        18.0,
+        168.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "74fab749c036d4e0daa45b9dd20eb16960e92f20742c9a33dc14acc9e926e594"
+    },
+    {
+      "step": 180,
+      "action": 1,
+      "pos": [
+        18.0,
+        168.54,
+        705.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "486d072cdc2492d4041ca12bacf87896aaecbbf7542b7b934eeaf3543c3b0deb"
+    },
+    {
+      "step": 181,
+      "action": 6,
+      "pos": [
+        18.0,
+        168.54,
+        705.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "486d072cdc2492d4041ca12bacf87896aaecbbf7542b7b934eeaf3543c3b0deb"
+    },
+    {
+      "step": 182,
+      "action": 0,
+      "pos": [
+        18.0,
+        168.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "74fab749c036d4e0daa45b9dd20eb16960e92f20742c9a33dc14acc9e926e594"
+    },
+    {
+      "step": 183,
+      "action": 4,
+      "pos": [
+        18.0,
+        168.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "74fab749c036d4e0daa45b9dd20eb16960e92f20742c9a33dc14acc9e926e594"
+    },
+    {
+      "step": 184,
+      "action": 2,
+      "pos": [
+        18.0,
+        167.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f5d4e00e52a9725abe93f64e212826d77fb6ac3238b52669d99b23f383b7b1d9"
+    },
+    {
+      "step": 185,
+      "action": 6,
+      "pos": [
+        18.0,
+        167.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "f5d4e00e52a9725abe93f64e212826d77fb6ac3238b52669d99b23f383b7b1d9"
+    },
+    {
+      "step": 186,
+      "action": 3,
+      "pos": [
+        18.0,
+        168.54,
+        704.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "74fab749c036d4e0daa45b9dd20eb16960e92f20742c9a33dc14acc9e926e594"
+    },
+    {
+      "step": 187,
+      "action": 0,
+      "pos": [
+        18.0,
+        168.54,
+        703.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "e0a925226d766080d06f99e628763a830b2a79d2862537c21f962a7dd0c6f0ef"
+    },
+    {
+      "step": 188,
+      "action": 0,
+      "pos": [
+        18.0,
+        168.54,
+        702.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "79fa95ef5a8d9fcbeb8e268685ac7dba76e941bcacba450dc0464d4d35472f66"
+    },
+    {
+      "step": 189,
+      "action": 5,
+      "pos": [
+        17.0,
+        84.02,
+        350.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "04903b96a18f455215f4fa9f870a4a22089f6213a2ced488de8fd0c3f7c92fdb"
+    },
+    {
+      "step": 190,
+      "action": 4,
+      "pos": [
+        18.0,
+        168.54,
+        702.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "79fa95ef5a8d9fcbeb8e268685ac7dba76e941bcacba450dc0464d4d35472f66"
+    },
+    {
+      "step": 191,
+      "action": 5,
+      "pos": [
+        17.0,
+        84.02,
+        350.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "04903b96a18f455215f4fa9f870a4a22089f6213a2ced488de8fd0c3f7c92fdb"
+    },
+    {
+      "step": 192,
+      "action": 3,
+      "pos": [
+        17.0,
+        85.02,
+        350.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "024711bdd04aece25fbb51db534e99286d6a01cf3a8b293dfc2427f8166c96e5"
+    },
+    {
+      "step": 193,
+      "action": 3,
+      "pos": [
+        17.0,
+        86.02,
+        350.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "ae3b4b10e39b4a1909119dad4b186156c0280b40947e3fbe6ecf3d9d0a90e046"
+    },
+    {
+      "step": 194,
+      "action": 3,
+      "pos": [
+        17.0,
+        87.02,
+        350.94
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b24c1591654e9df7f38f69adbce50e9ae1c983f46bdd3bf0bfe95c43e43caa24"
+    },
+    {
+      "step": 195,
+      "action": 4,
+      "pos": [
+        18.0,
+        174.54,
+        702.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "203b8273d86e5abc2cc742659b5657ed65703a051295c2c74050853aa497d7f2"
+    },
+    {
+      "step": 196,
+      "action": 4,
+      "pos": [
+        18.0,
+        174.54,
+        702.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "203b8273d86e5abc2cc742659b5657ed65703a051295c2c74050853aa497d7f2"
+    },
+    {
+      "step": 197,
+      "action": 0,
+      "pos": [
+        18.0,
+        174.54,
+        701.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "1de560e428b2f8f6be6c413fc8221d2eb65a83e371845822beac9ea08622ccb4"
+    },
+    {
+      "step": 198,
+      "action": 6,
+      "pos": [
+        18.0,
+        174.54,
+        701.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "1de560e428b2f8f6be6c413fc8221d2eb65a83e371845822beac9ea08622ccb4"
+    },
+    {
+      "step": 199,
+      "action": 3,
+      "pos": [
+        18.0,
+        175.54,
+        701.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b6e3031eccc69447e76d6c154b0fbfb01e70f5a35fd8882a2d4c7e622b20d627"
+    },
+    {
+      "step": 200,
+      "action": 4,
+      "pos": [
+        18.0,
+        175.54,
+        701.38
+      ],
+      "reward": -0.01,
+      "overlap": 0.0,
+      "obs_sha256": "b6e3031eccc69447e76d6c154b0fbfb01e70f5a35fd8882a2d4c7e622b20d627"
+    }
+  ]
+}

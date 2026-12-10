@@ -1,0 +1,5 @@
+provider,model,interface,prompt,layout,levels,reps,n_windows,n_windows_full,n_episodes,success,success_full_windows,pass^8,success@8,n_succ_0,n_succ_1,n_succ_2,n_succ_3,n_succ_4,n_succ_5,n_succ_6,n_succ_7,n_succ_8
+deepseek,deepseek-flash,step,navigate-7-react,montage,5,8,30,30,240,0.5875,0.5875,0.4333,0.7667,7,2,1,2,2,0,2,1,13
+deepseek,deepseek-flash,step,navigate-7-react,montage,full,8,20,20,160,0.1437,0.1437,0.0500,0.3500,13,2,2,1,0,0,1,0,1
+qwen,qwen3.7-plus,step,navigate-7-react,separate,5,8,30,30,240,0.4167,0.4167,0.2667,0.6667,10,4,3,0,2,1,1,1,8
+qwen,qwen3.7-plus,step,navigate-7-react,separate,full,8,20,20,160,0.1187,0.1187,0.1000,0.2000,16,1,1,0,0,0,0,0,2

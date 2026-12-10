@@ -1,0 +1,42 @@
+L,slide,window,label,n_families_stable,families,cat_A,cat_B,cat_C,cat_D,cat_E,cat_F,n_cats
+2,test_071,16 14 24,macro,2,ppo-ent ppo-tuned,1,0,1,0,1,0,3
+2,test_084,15 38 72,micro,3,ppo ppo-ent ppo-tuned,1,0,1,1,1,0,4
+2,test_097,16 16 154,micro,3,ppo ppo-ent ppo-tuned,0,0,1,1,1,0,3
+3,test_033,15 38 40,micro,3,ppo ppo-tuned ppo-tuned-cls,1,0,1,1,1,0,4
+3,test_104,15 36 65,macro,4,ppo ppo-ent ppo-tuned ppo-tuned-cls,1,1,1,0,1,0,4
+3,test_108,15 19 72,micro,4,ppo ppo-ent ppo-tuned ppo-tuned-cls,1,1,1,1,1,0,5
+4,test_011,14 16 43,itc,1,ppo,1,1,0,1,1,1,5
+4,test_071,14 27 7,macro,2,ppo ppo-tuned,1,0,1,0,1,0,3
+4,test_075,14 18 32,macro,2,ppo-ent ppo-tuned,1,1,1,0,1,1,5
+5,test_011,13 8 21,itc,1,ppo-tuned-z4-cls,1,1,0,1,1,1,5
+5,test_030,13 8 15,micro,2,ppo-tuned-cls ppo-tuned-z4,1,1,1,1,1,1,6
+5,test_046,12 6 2,micro,1,ppo-tuned-z4,1,1,0,1,1,1,5
+5,test_048,12 7 6,micro,4,ppo-tuned ppo-tuned-cls ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,1,1,1,6
+5,test_065,12 4 3,micro,2,ppo-tuned ppo-tuned-cls,1,1,1,1,1,1,6
+5,test_071,13 11 3,macro,1,ppo-tuned-cls,1,1,1,0,1,1,5
+5,test_074,13 9 17,micro,3,ppo-tuned ppo-tuned-cls ppo-tuned-z4,1,1,1,1,1,1,6
+5,test_079,12 6 3,micro,4,ppo-tuned ppo-tuned-cls ppo-tuned-z4 ppo-tuned-z4-cls,0,1,1,1,1,1,5
+5,test_110,12 11 7,micro,6,ppo ppo-ent ppo-tuned ppo-tuned-cls ppo-tuned-z4 ppo-tuned-z4-cls,0,1,1,1,1,1,5
+6,test_027,12 3 8,macro,2,ppo-ent ppo-tuned,1,1,1,0,1,1,5
+6,test_069,12 6 2,micro,2,ppo ppo-tuned,1,1,1,1,1,1,6
+6,test_094,11 2 3,macro,1,ppo-tuned,1,0,1,0,1,1,4
+6,test_102,12 5 4,micro,3,ppo ppo-ent ppo-tuned,0,1,1,1,1,1,5
+6,test_110,11 5 3,micro,1,ppo,1,1,1,1,1,1,6
+7,test_001,10 1 1,macro,1,ppo-tuned-z4-cls,1,1,1,0,1,1,5
+7,test_001,10 1 2,macro,1,ppo-tuned-cls,1,0,1,0,1,1,4
+7,test_026,10 1 1,macro,1,ppo-tuned-cls,1,1,1,0,1,1,5
+7,test_027,11 1 4,macro,1,ppo-tuned-z4-cls,1,1,1,0,1,1,5
+7,test_030,11 1 4,micro,1,ppo-tuned-z4,1,1,1,1,1,1,6
+7,test_048,10 1 1,micro,1,ppo-tuned-z4-cls,1,1,1,1,1,1,6
+7,test_061,11 1 4,macro,4,ppo-tuned ppo-tuned-cls ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,0,1,1,5
+7,test_064,11 1 4,micro,1,ppo-tuned-cls,1,1,1,1,1,1,6
+7,test_066,11 4 1,micro,2,ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,1,1,1,6
+7,test_074,11 2 4,micro,2,ppo-tuned ppo-tuned-cls,1,1,1,1,1,1,6
+7,test_092,10 2 2,micro,1,ppo-tuned-cls,1,1,0,1,1,1,5
+7,test_094,10 1 1,macro,5,ppo ppo-tuned ppo-tuned-cls ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,0,1,1,5
+7,test_102,11 2 2,micro,3,ppo-tuned ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,1,1,1,6
+7,test_108,11 1 4,micro,4,ppo-tuned ppo-tuned-cls ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,1,1,1,6
+7,test_121,11 1 3,macro,2,ppo-tuned-z4 ppo-tuned-z4-cls,1,1,1,0,1,1,5
+7,test_122,10 1 0,micro,1,ppo-tuned-z4-cls,1,1,1,1,1,1,6
+8,test_026,9 0 0,macro,2,ppo-ent ppo-tuned,0,1,1,0,1,0,3
+8,test_094,9 0 0,macro,2,ppo-ent ppo-tuned,0,1,0,0,1,1,3

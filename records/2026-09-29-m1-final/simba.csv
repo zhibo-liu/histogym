@@ -1,0 +1,3 @@
+run,head,lr,ent_coef,n_steps,val_sto_100k,det,at8,entropy_final,fps,cuda_max_mib,wall_h
+m1c-hp-lr3e-4-ent0-ns128,mlp,0.0003,0.0,128,0.4435,0.3452,0.631,1.5799,100.3772,162.5,0.23
+m1c-simba-l5-s0,simba,0.0003,0.0,128,0.2738,0.2262,0.5357,1.5506,90.3887,188.1,0.25

@@ -1,0 +1,65 @@
+method,L,class,n_slides,success,steps,steps_success,tiles_observed,tiles_observed_whole,n_episodes,source,tiles_col
+human (≥5×),human,all,46,0.7869,112.4239,56.9235,887.6052,1464.3669,506,pathogaze,tiles_budget
+human (≥5×),human,macro,19,0.8274,53.8728,18.0886,426.7364,842.4653,214,pathogaze,tiles_budget
+human (≥5×),human,micro,23,0.7714,143.9121,72.7530,1063.4480,1794.8541,255,pathogaze,tiles_budget
+human (≥5×),human,itc,4,0.6837,209.4848,150.3690,2065.6364,2518.0985,37,pathogaze,tiles_budget
+human (20×),human,all,46,0.4020,112.4239,79.0201,1194.7347,1464.3669,506,pathogaze,tiles_budget
+human (20×),human,macro,19,0.4402,53.8728,39.1077,605.0012,842.4653,214,pathogaze,tiles_budget
+human (20×),human,micro,23,0.3887,143.9121,97.8317,1472.1789,1794.8541,255,pathogaze,tiles_budget
+human (20×),human,itc,4,0.2973,209.4848,160.4375,2400.6648,2518.0985,37,pathogaze,tiles_budget
+bfs,full,all,46,1.0000,11.2391,11.2391,11.4130,,46,records/2026-09-29-scale/policies/bfs-c16val-Lnull.csv,tiles_viewed
+bfs,full,macro,19,1.0000,10.3684,10.3684,10.6316,,19,records/2026-09-29-scale/policies/bfs-c16val-Lnull.csv,tiles_viewed
+bfs,full,micro,23,1.0000,11.7826,11.7826,11.7826,,23,records/2026-09-29-scale/policies/bfs-c16val-Lnull.csv,tiles_viewed
+bfs,full,itc,4,1.0000,12.2500,12.2500,13.0000,,4,records/2026-09-29-scale/policies/bfs-c16val-Lnull.csv,tiles_viewed
+abmil@5,full,all,46,1.0000,1.0000,1.0000,13389.8478,,46,records/2026-09-30-references/policies/abmil-virchow2-c16val-Lnull-k5.csv,tiles_observed
+abmil@5,full,macro,19,1.0000,1.0000,1.0000,13690.0526,,19,records/2026-09-30-references/policies/abmil-virchow2-c16val-Lnull-k5.csv,tiles_observed
+abmil@5,full,micro,23,1.0000,1.0000,1.0000,12937.2174,,23,records/2026-09-30-references/policies/abmil-virchow2-c16val-Lnull-k5.csv,tiles_observed
+abmil@5,full,itc,4,1.0000,1.0000,1.0000,14566.5000,,4,records/2026-09-30-references/policies/abmil-virchow2-c16val-Lnull-k5.csv,tiles_observed
+surprise-scan,full,all,46,0.1087,27.9348,27.6000,44.6957,,46,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-Lnull.csv,tiles_observed
+surprise-scan,full,macro,19,0.2632,33.2632,27.6000,52.5263,,19,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-Lnull.csv,tiles_observed
+surprise-scan,full,micro,23,0.0000,24.0435,,38.7391,,23,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-Lnull.csv,tiles_observed
+surprise-scan,full,itc,4,0.0000,25.0000,,41.7500,,4,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-Lnull.csv,tiles_observed
+classifier-descent,full,all,46,0.3478,36.6522,15.3750,61.8696,,46,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-Lnull.csv,tiles_observed
+classifier-descent,full,macro,19,0.5789,28.4737,14.2727,54.4211,,19,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-Lnull.csv,tiles_observed
+classifier-descent,full,micro,23,0.1739,42.8696,18.5000,68.0000,,23,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-Lnull.csv,tiles_observed
+classifier-descent,full,itc,4,0.2500,39.7500,15.0000,62.0000,,4,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-Lnull.csv,tiles_observed
+ppo-virchow2,full,all,46,0.0000,48.0000,,8.5864,,1840,5 seeds × sto,tiles_observed
+ppo-virchow2,full,macro,19,0.0000,48.0000,,8.6263,,760,5 seeds × sto,tiles_observed
+ppo-virchow2,full,micro,23,0.0000,48.0000,,8.7457,,920,5 seeds × sto,tiles_observed
+ppo-virchow2,full,itc,4,0.0000,48.0000,,7.4812,,160,5 seeds × sto,tiles_observed
+dagger-bfs-virchow2,full,all,46,0.2446,40.4891,23.5914,65.0616,,1104,3 seeds × sto,tiles_observed
+dagger-bfs-virchow2,full,macro,19,0.5154,31.8553,19.3589,60.6601,,456,3 seeds × sto,tiles_observed
+dagger-bfs-virchow2,full,micro,23,0.0634,46.3152,31.2100,66.2736,,552,3 seeds × sto,tiles_observed
+dagger-bfs-virchow2,full,itc,4,0.0000,48.0000,,79.0000,,96,3 seeds × sto,tiles_observed
+"vlm-deepseek-flash (step, react)",full,all,46,0.1957,41.6087,15.3333,82.5435,,46,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+"vlm-deepseek-flash (step, react)",full,macro,19,0.3684,35.2105,13.2857,72.7368,,19,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+"vlm-deepseek-flash (step, react)",full,micro,23,0.0870,45.7826,22.5000,85.8261,,23,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+"vlm-deepseek-flash (step, react)",full,itc,4,0.0000,48.0000,,110.2500,,4,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+bfs,5,all,46,1.0000,6.1087,6.1087,6.2283,,82,records/2026-09-29-scale/policies/bfs-c16val-L5.csv,tiles_viewed
+bfs,5,macro,19,1.0000,5.5263,5.5263,5.9474,,38,records/2026-09-29-scale/policies/bfs-c16val-L5.csv,tiles_viewed
+bfs,5,micro,23,1.0000,6.4130,6.4130,6.4348,,38,records/2026-09-29-scale/policies/bfs-c16val-L5.csv,tiles_viewed
+bfs,5,itc,4,1.0000,7.1250,7.1250,6.3750,,6,records/2026-09-29-scale/policies/bfs-c16val-L5.csv,tiles_viewed
+abmil@5,5,all,46,0.9783,1.0000,1.0000,192.6087,,82,records/2026-09-30-references/policies/abmil-virchow2-c16val-L5-k5.csv,tiles_observed
+abmil@5,5,macro,19,0.9737,1.0000,1.0000,191.1316,,38,records/2026-09-30-references/policies/abmil-virchow2-c16val-L5-k5.csv,tiles_observed
+abmil@5,5,micro,23,1.0000,1.0000,1.0000,195.9783,,38,records/2026-09-30-references/policies/abmil-virchow2-c16val-L5-k5.csv,tiles_observed
+abmil@5,5,itc,4,0.8750,1.0000,1.0000,180.2500,,6,records/2026-09-30-references/policies/abmil-virchow2-c16val-L5-k5.csv,tiles_observed
+surprise-scan,5,all,46,0.3043,17.6630,12.1136,25.2826,,82,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-L5.csv,tiles_observed
+surprise-scan,5,macro,19,0.5263,15.6053,12.0000,22.9211,,38,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-L5.csv,tiles_observed
+surprise-scan,5,micro,23,0.1739,18.9565,12.4167,26.9130,,38,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-L5.csv,tiles_observed
+surprise-scan,5,itc,4,0.0000,20.0000,,27.1250,,6,records/2026-09-30-references/policies/surprise-scan-virchow2-c16val-L5.csv,tiles_observed
+classifier-descent,5,all,46,0.8261,9.9022,7.8488,20.0326,,82,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-L5.csv,tiles_observed
+classifier-descent,5,macro,19,0.9474,8.2368,7.5789,17.8421,,38,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-L5.csv,tiles_observed
+classifier-descent,5,micro,23,0.8043,10.2609,8.0227,20.9783,,38,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-L5.csv,tiles_observed
+classifier-descent,5,itc,4,0.3750,15.7500,8.5000,25.0000,,6,records/2026-09-30-references/policies/classifier-descent-virchow2-c16val-L5.csv,tiles_observed
+ppo-virchow2,5,all,46,0.5984,12.5348,8.4977,25.2079,,3280,5 seeds × sto,tiles_observed
+ppo-virchow2,5,macro,19,0.8033,9.2237,6.8296,23.9553,,1520,5 seeds × sto,tiles_observed
+ppo-virchow2,5,micro,23,0.5049,14.1793,9.3335,26.2620,,1520,5 seeds × sto,tiles_observed
+ppo-virchow2,5,itc,4,0.1625,18.8062,12.9328,25.0969,,240,5 seeds × sto,tiles_observed
+dagger-bfs-virchow2,5,all,46,0.5580,12.7550,8.1872,21.6146,,1968,3 seeds × sto,tiles_observed
+dagger-bfs-virchow2,5,macro,19,0.7829,9.3607,6.6806,21.6798,,912,3 seeds × sto,tiles_observed
+dagger-bfs-virchow2,5,micro,23,0.4484,14.5281,9.3578,22.0670,,912,3 seeds × sto,tiles_observed
+dagger-bfs-virchow2,5,itc,4,0.1198,18.6823,9.0397,18.7031,,144,3 seeds × sto,tiles_observed
+"vlm-deepseek-flash (step, react)",5,all,46,0.4783,14.1196,7.5893,31.1630,,82,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+"vlm-deepseek-flash (step, react)",5,macro,19,0.7632,10.0263,6.8889,24.1053,,38,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+"vlm-deepseek-flash (step, react)",5,micro,23,0.3261,16.4783,8.8500,36.1957,,38,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed
+"vlm-deepseek-flash (step, react)",5,itc,4,0.0000,20.0000,,35.7500,,6,results/vlm/deepseek/vlm-deepseek-*-step-navigate-7-react-montage-L{L}-t0-episodes.csv,tiles_observed

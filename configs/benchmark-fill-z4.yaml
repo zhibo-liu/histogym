@@ -1,0 +1,32 @@
+# v0.3.19（任务书 46-B）：tuned PPO + 四子格（zoom_children: 4）× L ∈ {2, 3, 4, 6, 8, 9} × seeds 0–2 × 500k = 18 个 run。
+# = benchmark-close-C.yaml 的超参，只把档换成 L3（configs/ppo_l3.yaml）与 configs/curve/。run 名 close-C-z4-l<L>-s<seed>。
+# scripts/benchmark.py --grid configs/benchmark-fill-z4.yaml {--dry_run | --run | --collect}
+name: fill-z4
+ablation: true
+name_prefix: close
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {feature_store_mode: mmap}
+extra:
+  - {group: C, variant: z4-l2, config: configs/curve/ppo_l2.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l3, config: configs/ppo_l3.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l4, config: configs/curve/ppo_l4.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l6, config: configs/curve/ppo_l6.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l8, config: configs/curve/ppo_l8.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+  - {group: C, variant: z4-l9, config: configs/curve/ppo_l9.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, zoom_children: 4}}
+
+run_order: [C]
+gpus: [0, 1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

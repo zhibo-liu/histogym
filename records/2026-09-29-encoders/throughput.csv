@@ -1,0 +1,8 @@
+encoder,batch,n_timed,tile_per_s,peak_mem_gb,dim,dim_registry,nan,inf,load_s,fp16,feat_mean_norm,verdict,warnings
+resnet50,64,1900,837.312,0.746,2048,2048,0,0,2.74,False,12.294,main-ok,
+gigapath-flash,64,1900,2266.982,0.244,384,384,0,0,1.434,True,50.761,main-ok,
+virchow2,64,1900,108.31,1.868,2560,2560,0,0,12.884,True,44.619,main-ok,
+uni2-h,64,1900,104.714,2.104,1536,1536,0,0,14.935,True,16.894,main-ok,
+h-optimus-0,64,1900,63.094,2.944,1536,1536,0,0,31.852,True,30.987,main-ok,
+phikon-v2,64,1900,273.547,1.014,1024,1024,0,0,4.418,True,8.78,main-ok,
+midnight,64,1900,57.794,3.058,1536,1536,0,0,1.453,True,9.152,main-ok,

@@ -1,0 +1,4 @@
+encoder,dim,n_tiles,n_slides,tile_acc,tile_acc_fold_std,balanced_acc,slide_vote_acc,chance
+virchow2,2560,24042,87,0.9735,0.0033,0.9735,1.0000,0.1667
+gigapath-flash,384,24042,87,0.9292,0.0154,0.9292,0.9885,0.1667
+resnet50,2048,24042,87,0.8185,0.0256,0.8185,0.9885,0.1667

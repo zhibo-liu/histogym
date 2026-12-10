@@ -1,0 +1,31 @@
+# v0.3.10（任务书 36-G）：第二器官 PANDA 的难度曲线。
+# scripts/benchmark.py --grid configs/benchmark-panda.yaml {--dry_run | --run | --collect --md}
+# 机制同 benchmark-gap2.yaml；run 名 panda-<group>-l<L>-s<seed>：
+#   base = ent_coef 0（主表配方），ent = ent_coef 0.01。PANDA-500 × virchow2 × 500k × seeds 0–2 = 30 run。
+name: panda
+ablation: true
+name_prefix: panda
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {feature_store_mode: mmap}
+extra:
+  - {group: base, variant: l3,    config: configs/panda/ppo_l3.yaml,    dataset: panda}
+  - {group: base, variant: l4,    config: configs/panda/ppo_l4.yaml,    dataset: panda}
+  - {group: base, variant: l5,    config: configs/panda/ppo_l5.yaml,    dataset: panda}
+  - {group: base, variant: l6,    config: configs/panda/ppo_l6.yaml,    dataset: panda}
+  - {group: base, variant: lfull, config: configs/panda/ppo_lnull.yaml, dataset: panda}
+  - {group: ent,  variant: l3,    config: configs/panda/ppo_l3.yaml,    dataset: panda, set: {ent_coef: 0.01}}
+  - {group: ent,  variant: l4,    config: configs/panda/ppo_l4.yaml,    dataset: panda, set: {ent_coef: 0.01}}
+  - {group: ent,  variant: l5,    config: configs/panda/ppo_l5.yaml,    dataset: panda, set: {ent_coef: 0.01}}
+  - {group: ent,  variant: l6,    config: configs/panda/ppo_l6.yaml,    dataset: panda, set: {ent_coef: 0.01}}
+  - {group: ent,  variant: lfull, config: configs/panda/ppo_lnull.yaml, dataset: panda, set: {ent_coef: 0.01}}
+
+run_order: [base, ent]
+gpus: [0, 1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  panda: {virchow2: 10}
+  mmap: {virchow2: 10, default: 10}

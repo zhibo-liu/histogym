@@ -1,0 +1,7 @@
+tier,method1,method2,n_windows,n_slides,mean1,mean2,diff,ci_lo,ci_hi,p_boot
+full,ppo-tuned-z4-cls,ppo-tuned-cls,47,47,0.2012,0.2571,-0.0559,-0.0922,-0.0239,0.9999
+full,ppo-tuned-z4-cls,ppo-tuned-z4,47,47,0.2012,0.2199,-0.0186,-0.0523,0.0160,0.8674
+full,ppo-tuned-z4-cls,classifier-descent,47,47,0.2012,0.3404,-0.1392,-0.2518,-0.0363,0.9967
+full,ppo-tuned-z4-cls,beam-b2,47,47,0.2012,0.4681,-0.2668,-0.3874,-0.1471,1.0000
+7,ppo-tuned-z4-cls,classifier-descent,80,47,0.4646,0.4625,0.0021,-0.0958,0.0999,0.4704
+5,ppo-tuned-z4-cls,classifier-descent,84,47,0.7287,0.8333,-0.1047,-0.1647,-0.0455,0.9994

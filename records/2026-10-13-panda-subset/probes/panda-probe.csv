@@ -1,0 +1,11 @@
+image_id,data_provider,isup_grade,gleason_score,role,openslide_ok,vendor,level_count,level_dimensions,level_downsamples,mpp_x,mpp_source,target_offset,target_mpp,dz_levels,z_max,z_init,z_whole,L_full_offset1,L_full_offset_rule,mask_ok,mask_reader,mask_levels,mask_red_values,tissue_frac,cancer_frac,read_s
+c55d70318adf126c5f91d224c00d2c01,radboud,1,3+3,pool,1,generic-tiff,3,9984x15360 2496x3840 624x960,1 4 16,0.486188,openslide.mpp-x,0,0.4862,15,14,9,8,6,7,1,openslide,3,0 1 2 3,0.1958,0.148,0.063
+0dccbb58add854759951038d5ee736ab,radboud,1,3+3,pool,1,generic-tiff,3,5120x27904 1280x6976 320x1744,1 4 16,0.486188,openslide.mpp-x,0,0.4862,16,15,11,8,7,8,1,openslide,3,0 1 2 3,0.2377,0.0362,0.05
+1f722fff98986499a0aea339cd05a75d,radboud,1,3+3,pool,1,generic-tiff,3,10496x18944 2624x4736 656x1184,1 4 16,0.486188,openslide.mpp-x,0,0.4862,16,15,10,8,7,8,1,openslide,3,0 1 2,0.1026,0.0,0.069
+e187fc91f755db1d0885f19a0b333523,radboud,1,3+3,pool,1,generic-tiff,3,6400x7424 1600x1856 400x464,1 4 16,0.486188,openslide.mpp-x,0,0.4862,14,13,9,8,5,6,1,openslide,3,0 1 2 3,0.2468,0.0847,0.019
+441b527337da4319cf700b6e7da9fa0c,radboud,1,3+3,pool,1,generic-tiff,3,10752x20480 2688x5120 672x1280,1 4 16,0.486188,openslide.mpp-x,0,0.4862,16,15,10,8,7,8,1,openslide,3,0 1 2 3,0.1287,0.1151,0.078
+28dedadd36e56681c6bdd7fe04297ac8,karolinska,5,4+5,probe,1,generic-tiff,3,34816x40704 8704x10176 2176x2544,1 4 16,0.452018,openslide.mpp-x,0,0.452,17,16,9,8,8,9,1,openslide,3,0 1 2,0.0203,0.6114,0.489
+a1e7bd4137e20d1bc42c637990986dea,karolinska,4,4+4,probe,1,generic-tiff,3,32868x24393 8217x6098 2054x1524,1 4 16,0.503198,openslide.mpp-x,0,0.5032,17,16,10,8,8,9,1,openslide,3,0 1 2,0.0379,0.1257,0.265
+4ce48c81c3798a282d027de3a13cb9ad,karolinska,1,3+3,probe,1,generic-tiff,3,20916x34304 5229x8576 1307x2144,1 4 16,0.503198,openslide.mpp-x,0,0.5032,17,16,10,8,8,9,1,openslide,3,0 1 2,0.0137,0.5454,0.24
+8a4f3f6ba6b4107029e77e1b1b75c069,karolinska,1,3+3,probe,1,generic-tiff,3,22908x23185 5727x5796 1431x1449,1 4 16,0.503198,openslide.mpp-x,0,0.5032,16,15,9,8,7,8,1,openslide,3,0 1 2,0.0309,0.9002,0.167
+bc744055e1e8b0da22a2493c6e174fc1,karolinska,1,3+3,probe,1,generic-tiff,3,24900x33176 6225x8294 1556x2073,1 4 16,0.503198,openslide.mpp-x,0,0.5032,17,16,10,8,8,9,1,openslide,3,0 1 2,0.0159,0.4717,0.276

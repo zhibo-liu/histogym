@@ -1,0 +1,66 @@
+# v0.3.11（任务书 37-B）：论文补缺——L=7 超参小网格 + full ent_coef 0.01 的 1M 步。
+# scripts/benchmark.py --grid configs/benchmark-paper.yaml {--dry_run | --run | --collect --md} [--groups B1,B3]
+# 机制同 benchmark-gap2.yaml；run 名 paper-<group>-<variant>-s<seed>。c16 全量 × virchow2。
+#   B1：configs/ppo_l7.yaml × lr {3e-4, 1e-4} × n_steps {128, 512, 2048} × ent_coef {0, 0.01, 0.03}
+#       = 18 run × 100k × seed 0；判据 = 100k 时 callback 的 val sto。
+#   B2：B1 最佳组合 × seeds 0–2 × 500k（与默认 {3e-4, 128, 0} 差 > 0.05 才跑；条目在 B1 出结果后追加）。
+#   B3：full（configs/ppo_lnull.yaml）ent_coef 0.01 × seeds 0–2 × 1M，save_at 500k。
+name: paper
+ablation: true
+name_prefix: paper
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {feature_store_mode: mmap}
+extra:
+  - {group: B1, variant: lr3e-4-n128-e0, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 128, ent_coef: 0.0}}
+  - {group: B1, variant: lr3e-4-n128-e0.01, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 128, ent_coef: 0.01}}
+  - {group: B1, variant: lr3e-4-n128-e0.03, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 128, ent_coef: 0.03}}
+  - {group: B1, variant: lr3e-4-n512-e0, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 512, ent_coef: 0.0}}
+  - {group: B1, variant: lr3e-4-n512-e0.01, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 512, ent_coef: 0.01}}
+  - {group: B1, variant: lr3e-4-n512-e0.03, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 512, ent_coef: 0.03}}
+  - {group: B1, variant: lr3e-4-n2048-e0, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 2048, ent_coef: 0.0}}
+  - {group: B1, variant: lr3e-4-n2048-e0.01, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 2048, ent_coef: 0.01}}
+  - {group: B1, variant: lr3e-4-n2048-e0.03, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0003, n_steps: 2048, ent_coef: 0.03}}
+  - {group: B1, variant: lr1e-4-n128-e0, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 128, ent_coef: 0.0}}
+  - {group: B1, variant: lr1e-4-n128-e0.01, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 128, ent_coef: 0.01}}
+  - {group: B1, variant: lr1e-4-n128-e0.03, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 128, ent_coef: 0.03}}
+  - {group: B1, variant: lr1e-4-n512-e0, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 512, ent_coef: 0.0}}
+  - {group: B1, variant: lr1e-4-n512-e0.01, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 512, ent_coef: 0.01}}
+  - {group: B1, variant: lr1e-4-n512-e0.03, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 512, ent_coef: 0.03}}
+  - {group: B1, variant: lr1e-4-n2048-e0, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 2048, ent_coef: 0.0}}
+  - {group: B1, variant: lr1e-4-n2048-e0.01, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 2048, ent_coef: 0.01}}
+  - {group: B1, variant: lr1e-4-n2048-e0.03, config: configs/ppo_l7.yaml, seeds: [0], total_timesteps: 100000,
+     set: {learning_rate: 0.0001, n_steps: 2048, ent_coef: 0.03}}
+  # B2（37-B 步骤 2，B1 出结果后追加）：B1 seed 0 的 100k val sto 最高 = {1e-4, 2048, 0} 0.250，
+  # 默认 {3e-4, 128, 0} 0.009，差 +0.241 > 0.05 → 跑。
+  - {group: B2, variant: lr1e-4-n2048-e0, config: configs/ppo_l7.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0}}
+  - {group: B3, variant: ent-lfull-1m, config: configs/ppo_lnull.yaml, total_timesteps: 1000000,
+     set: {ent_coef: 0.01, save_at: [500000]}}
+
+run_order: [B3, B1, B2]
+gpus: [0, 1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

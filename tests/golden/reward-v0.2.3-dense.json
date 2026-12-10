@@ -1,0 +1,1609 @@
+{
+  "seed": 4,
+  "tile_size": 128,
+  "n_steps": 200,
+  "source": "v0.1.1-trajectory.json",
+  "reward_mode": "dense",
+  "steps": [
+    {
+      "step": 1,
+      "reward": 0.004672796839837498,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0546727968398375,
+      "phi": -1.0934559367967538
+    },
+    {
+      "step": 2,
+      "reward": 0.004672796839837498,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0546727968398375,
+      "phi": -1.0934559367967538
+    },
+    {
+      "step": 3,
+      "reward": 0.004672796839837498,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0546727968398375,
+      "phi": -1.0934559367967538
+    },
+    {
+      "step": 4,
+      "reward": 0.04210588370188399,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.092105883701884,
+      "phi": -1.0858936970266435
+    },
+    {
+      "step": 5,
+      "reward": 0.004294684851332595,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0542946848513326,
+      "phi": -1.0858936970266435
+    },
+    {
+      "step": 6,
+      "reward": 0.004294684851332595,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0542946848513326,
+      "phi": -1.0858936970266435
+    },
+    {
+      "step": 7,
+      "reward": 0.004294684851332595,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0542946848513326,
+      "phi": -1.0858936970266435
+    },
+    {
+      "step": 8,
+      "reward": 0.004294684851332595,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0542946848513326,
+      "phi": -1.0858936970266435
+    },
+    {
+      "step": 9,
+      "reward": 0.004294684851332595,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0542946848513326,
+      "phi": -1.0858936970266435
+    },
+    {
+      "step": 10,
+      "reward": -0.4208791154305535,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.3708791154305535,
+      "phi": -1.171787394053287
+    },
+    {
+      "step": 11,
+      "reward": 0.3167451061557414,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.3667451061557414,
+      "phi": -1.1095337099213523
+    },
+    {
+      "step": 12,
+      "reward": -0.10555335907135084,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.05555335907135084,
+      "phi": -1.131964021955174
+    },
+    {
+      "step": 13,
+      "reward": -0.6466237075803516,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.5966237075803515,
+      "phi": -1.263928043910348
+    },
+    {
+      "step": 14,
+      "reward": 0.6664183108736277,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.7164183108736277,
+      "phi": -1.131964021955174
+    },
+    {
+      "step": 15,
+      "reward": -0.6466237075803516,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.5966237075803515,
+      "phi": -1.263928043910348
+    },
+    {
+      "step": 16,
+      "reward": 0.2542897224491381,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.3042897224491381,
+      "phi": -1.2152223226469903
+    },
+    {
+      "step": 17,
+      "reward": -1.0545893809702533,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.0045893809702533,
+      "phi": -1.4304446452939807
+    },
+    {
+      "step": 18,
+      "reward": 0.021522232264699112,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.07152223226469911,
+      "phi": -1.4304446452939807
+    },
+    {
+      "step": 19,
+      "reward": 0.2395704912282693,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2895704912282693,
+      "phi": -1.386394491968007
+    },
+    {
+      "step": 20,
+      "reward": 0.23866437229875587,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.28866437229875586,
+      "phi": -1.342082441927531
+    },
+    {
+      "step": 21,
+      "reward": -0.20224052560397937,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.15224052560397938,
+      "phi": -1.386394491968007
+    },
+    {
+      "step": 22,
+      "reward": 0.019319724598400076,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.06931972459840008,
+      "phi": -1.386394491968007
+    },
+    {
+      "step": 23,
+      "reward": -0.19872853436517007,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.14872853436517008,
+      "phi": -1.4304446452939807
+    },
+    {
+      "step": 24,
+      "reward": 0.22250792624534005,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.27250792624534004,
+      "phi": -1.3898414747928411
+    },
+    {
+      "step": 25,
+      "reward": 0.019492073739642055,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.06949207373964206,
+      "phi": -1.3898414747928411
+    },
+    {
+      "step": 26,
+      "reward": 0.18880768432198441,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2388076843219844,
+      "phi": -1.3556363009378225
+    },
+    {
+      "step": 27,
+      "reward": -0.25802234901211024,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.20802234901211025,
+      "phi": -1.411354313879035
+    },
+    {
+      "step": 28,
+      "reward": 1.038669642544563,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 1.088669642544563,
+      "phi": -1.2056771569395175
+    },
+    {
+      "step": 29,
+      "reward": 0.010283857846975539,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.06028385784697554,
+      "phi": -1.2056771569395175
+    },
+    {
+      "step": 30,
+      "reward": 0.010283857846975539,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.06028385784697554,
+      "phi": -1.2056771569395175
+    },
+    {
+      "step": 31,
+      "reward": 0.010283857846975539,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.06028385784697554,
+      "phi": -1.2056771569395175
+    },
+    {
+      "step": 32,
+      "reward": -0.15354286887515717,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.10354286887515718,
+      "phi": -1.2387734653682312
+    },
+    {
+      "step": 33,
+      "reward": 0.6029030000547841,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.6529030000547842,
+      "phi": -1.1193867326841156
+    },
+    {
+      "step": 34,
+      "reward": 0.005969336634206221,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.055969336634206224,
+      "phi": -1.1193867326841156
+    },
+    {
+      "step": 35,
+      "reward": -0.5849949901521667,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.5349949901521667,
+      "phi": -1.2387734653682312
+    },
+    {
+      "step": 36,
+      "reward": 0.01193867326841129,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.06193867326841129,
+      "phi": -1.2387734653682312
+    },
+    {
+      "step": 37,
+      "reward": -1.1699899803043323,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.1199899803043323,
+      "phi": -1.4775469307364624
+    },
+    {
+      "step": 38,
+      "reward": 0.25703365947710727,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.30703365947710726,
+      "phi": -1.4304446452939807
+    },
+    {
+      "step": 39,
+      "reward": 0.22250792624534005,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.27250792624534004,
+      "phi": -1.3898414747928411
+    },
+    {
+      "step": 40,
+      "reward": -1.9102232264849217,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.8602232264849217,
+      "phi": -1.7796829495856823
+    },
+    {
+      "step": 41,
+      "reward": -0.1551840041227392,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.1051840041227392,
+      "phi": -1.8189088387982122
+    },
+    {
+      "step": 42,
+      "reward": -0.855455806008939,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.805455806008939,
+      "phi": -2.0
+    },
+    {
+      "step": 43,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 44,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 45,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 46,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 47,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 48,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 49,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 50,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 51,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 52,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 53,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 54,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 55,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 56,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 57,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 58,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 59,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 60,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 61,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 62,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 63,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 64,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 65,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 66,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 67,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 68,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 69,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 70,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 71,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 72,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 73,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 74,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 75,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 76,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 77,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 78,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 79,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 80,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 81,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 82,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 83,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 84,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 85,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 86,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 87,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 88,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 89,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 90,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 91,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 92,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 93,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 94,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 95,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 96,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 97,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 98,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 99,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 100,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 101,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 102,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 103,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 104,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 105,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 106,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 107,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 108,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 109,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 110,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 111,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 112,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 113,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 114,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 115,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 116,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 117,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 118,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 119,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 120,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 121,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 122,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 123,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 124,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 125,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 126,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 127,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 128,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 129,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 130,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 131,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 132,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 133,
+      "reward": 1.0833131802241813,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 1.1333131802241814,
+      "phi": -1.7912498625809734
+    },
+    {
+      "step": 134,
+      "reward": -0.18217329722146397,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.13217329722146398,
+      "phi": -1.8360449717426932
+    },
+    {
+      "step": 135,
+      "reward": 0.26353803893764743,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.3135380389376474,
+      "phi": -1.7912498625809734
+    },
+    {
+      "step": 136,
+      "reward": -0.18500845435018504,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.13500845435018505,
+      "phi": -1.8366177307585965
+    },
+    {
+      "step": 137,
+      "reward": 0.041830886537930254,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.09183088653793026,
+      "phi": -1.8366177307585965
+    },
+    {
+      "step": 138,
+      "reward": 0.041830886537930254,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.09183088653793026,
+      "phi": -1.8366177307585965
+    },
+    {
+      "step": 139,
+      "reward": -0.1711204833135504,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.12112048331355041,
+      "phi": -1.8796382095164712
+    },
+    {
+      "step": 140,
+      "reward": 0.04398191047582327,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.09398191047582327,
+      "phi": -1.8796382095164712
+    },
+    {
+      "step": 141,
+      "reward": -0.1800338531359002,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.1300338531359002,
+      "phi": -1.9248939193370216
+    },
+    {
+      "step": 142,
+      "reward": 0.2482815377981285,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2982815377981285,
+      "phi": -1.8840783957347433
+    },
+    {
+      "step": 143,
+      "reward": 0.04420391978673725,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.09420391978673726,
+      "phi": -1.8840783957347433
+    },
+    {
+      "step": 144,
+      "reward": -0.15783292204453953,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.10783292204453954,
+      "phi": -1.9248939193370216
+    },
+    {
+      "step": 145,
+      "reward": -0.16726185839648905,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.11726185839648906,
+      "phi": -1.9680265565821409
+    },
+    {
+      "step": 146,
+      "reward": 2.4442670553699055,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 2.4942670553699053,
+      "phi": -1.4840132782910704
+    },
+    {
+      "step": 147,
+      "reward": 0.23197236201186194,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.28197236201186193,
+      "phi": -1.4420391978673717
+    },
+    {
+      "step": 148,
+      "reward": -2.165992069550121,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -2.115992069550121,
+      "phi": -1.8840783957347433
+    },
+    {
+      "step": 149,
+      "reward": -0.1995056110883841,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.14950561108838412,
+      "phi": -1.933312644396384
+    },
+    {
+      "step": 150,
+      "reward": 0.22519426564334927,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.27519426564334926,
+      "phi": -1.897246253805772
+    },
+    {
+      "step": 151,
+      "reward": -0.21585505522366705,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.16585505522366706,
+      "phi": -1.9499164291419246
+    },
+    {
+      "step": 152,
+      "reward": 0.30821318937105274,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.35821318937105273,
+      "phi": -1.897246253805772
+    },
+    {
+      "step": 153,
+      "reward": 0.2084411322857938,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2584411322857938,
+      "phi": -1.8642000276248618
+    },
+    {
+      "step": 154,
+      "reward": -0.12036881821426144,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.07036881821426144,
+      "phi": -1.897246253805772
+    },
+    {
+      "step": 155,
+      "reward": 0.044862312690289216,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.09486231269028922,
+      "phi": -1.897246253805772
+    },
+    {
+      "step": 156,
+      "reward": -0.4637687309711402,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.4137687309711402,
+      "phi": -2.0
+    },
+    {
+      "step": 157,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 158,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 159,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 160,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 161,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 162,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 163,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 164,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 165,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 166,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 167,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 168,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 169,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 170,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 171,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 172,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 173,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 174,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 175,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 176,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 177,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 178,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 179,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 180,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 181,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 182,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 183,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 184,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 185,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 186,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 187,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 188,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 189,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 190,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 191,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 192,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 193,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 194,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 195,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 196,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 197,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 198,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 199,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    },
+    {
+      "step": 200,
+      "reward": 0.050000000000000086,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.10000000000000009,
+      "phi": -2.0
+    }
+  ]
+}

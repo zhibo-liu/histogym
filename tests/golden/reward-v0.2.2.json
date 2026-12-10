@@ -1,0 +1,1208 @@
+{
+  "seed": 4,
+  "tile_size": 128,
+  "n_steps": 200,
+  "source": "v0.1.1-trajectory.json",
+  "steps": [
+    {
+      "step": 1,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 2,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 3,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 4,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 5,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 6,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 7,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 8,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 9,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 10,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 11,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 12,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 13,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 14,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 15,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 16,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 17,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 18,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 19,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 20,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 21,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 22,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 23,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 24,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 25,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 26,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 27,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 28,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 29,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 30,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 31,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 32,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 33,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 34,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 35,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 36,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 37,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 38,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 39,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 40,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 41,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 42,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 43,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 44,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 45,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 46,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 47,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 48,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 49,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 50,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 51,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 52,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 53,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 54,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 55,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 56,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 57,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 58,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 59,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 60,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 61,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 62,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 63,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 64,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 65,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 66,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 67,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 68,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 69,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 70,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 71,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 72,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 73,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 74,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 75,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 76,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 77,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 78,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 79,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 80,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 81,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 82,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 83,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 84,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 85,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 86,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 87,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 88,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 89,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 90,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 91,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 92,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 93,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 94,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 95,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 96,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 97,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 98,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 99,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 100,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 101,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 102,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 103,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 104,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 105,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 106,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 107,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 108,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 109,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 110,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 111,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 112,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 113,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 114,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 115,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 116,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 117,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 118,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 119,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 120,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 121,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 122,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 123,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 124,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 125,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 126,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 127,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 128,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 129,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 130,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 131,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 132,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 133,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 134,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 135,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 136,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 137,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 138,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 139,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 140,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 141,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 142,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 143,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 144,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 145,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 146,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 147,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 148,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 149,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 150,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 151,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 152,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 153,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 154,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 155,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 156,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 157,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 158,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 159,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 160,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 161,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 162,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 163,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 164,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 165,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 166,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 167,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 168,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 169,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 170,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 171,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 172,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 173,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 174,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 175,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 176,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 177,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 178,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 179,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 180,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 181,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 182,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 183,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 184,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 185,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 186,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 187,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 188,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 189,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 190,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 191,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 192,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 193,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 194,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 195,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 196,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 197,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 198,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 199,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    },
+    {
+      "step": 200,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# v0.3.13（任务书 40-A）：tuned PPO 整片 1M 步 × seeds 0–2。
+# 与 configs/benchmark-tuned.yaml 的 `tuned-A-lfull` 条目逐字相同（configs/ppo_lnull.yaml +
+# {lr 1e-4, n_steps 2048, ent_coef 0} + mmap，eval_freq 不变），只改 total_timesteps = 1M；
+# save_at 500k 只多存一个检查点（同 37-B3），不影响训练。
+# run 名 close-A-lfull-1m-s<seed>。
+# scripts/benchmark.py --grid configs/benchmark-close-A.yaml {--dry_run | --run | --collect}
+name: close-A
+ablation: true
+name_prefix: close
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 1000000
+set: {feature_store_mode: mmap}
+extra:
+  - {group: A, variant: lfull-1m, config: configs/ppo_lnull.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0, save_at: [500000]}}
+
+run_order: [A]
+gpus: [0, 1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

@@ -1,0 +1,29 @@
+# v0.3.7（任务书 31）：VLM agent 的评估设定。**没有密钥**——密钥、base_url 只在
+# ~/.config/historl/keys.env（<P>_API_KEY / <P>_BASE_URL），脚本从环境变量读。
+# 模型 id / 单价 / 上限的数字抄自 2026-10-14 的 keys.env（VLM_<P>_MODEL / _PRICE_IN / _PRICE_OUT /
+# _CAP_USD），仅作记录；运行时仍以环境变量为准（histogym/policies/llm_policy.py）。
+providers:
+  qwen:
+    model: qwen3.7-plus          # thinking 关
+    protocol: anthropic          # keys.env 里的 base_url 是 Anthropic 兼容端点（/apps/anthropic）
+    layout: separate             # 256² 当前 tile + 512² 缩略图 + 384×256 六落点
+    price_in: 0.40               # 美元 / 百万 token
+    price_out: 1.60
+    cap_usd: 40
+  deepseek:
+    model: deepseek-flash        # thinking 关
+    protocol: openai
+    layout: montage              # 768² 的 3×3 蒙太奇 + 512² 缩略图
+    price_in: 0.30
+    price_out: 1.20
+    cap_usd: 30
+  # kimi / minimax：2026-10-14 keys.env 里没有，跳过
+token_cap_in: 45000000           # 31 §6.2：或 45M 输入 token，先到者停该家
+eval_windows: splits/c16-eval-windows.csv
+split: val
+levels: [5, 7, full]             # config 取 configs/ppo_l5.yaml / ppo_l7.yaml / ppo_lnull.yaml（max_step 20 / 36 / 48）
+interfaces: [step, jump]
+prompts: [navigate-7, navigate-7-react]   # navigate-1（单 tile）只在一家、L=5 作对照
+det: {temperature: 0, repeat: 1}
+sto: {temperature: 1, repeat: 8, subset: {"5": 30, full: 20}, seed: 0}
+workers: 8

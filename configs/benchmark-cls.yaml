@@ -1,0 +1,27 @@
+# v0.3.16（任务书 43）：tuned PPO + 分类器分数观测（obs_cls）× {full, L7, L5} × seeds 0–2 × 500k。
+# 与 benchmark-tuned.yaml 同超参 {lr 1e-4, n_steps 2048, ent_coef 0}；唯一差别 obs_cls: true。
+# 分类器 = results/classifiers/<enc>-subtree-*.pkl（29 号，c16 train 上训）。run 名 cls-A-l<L>-s<seed>。
+# scripts/benchmark.py --grid configs/benchmark-cls.yaml {--dry_run | --run | --collect --md}
+name: cls
+ablation: true
+name_prefix: cls
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {feature_store_mode: mmap, obs_cls: true, cls_root: results/classifiers}
+extra:
+  - {group: A, variant: lfull, config: configs/ppo_lnull.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0}}
+  - {group: A, variant: l7, config: configs/ppo_l7.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0}}
+  - {group: A, variant: l5, config: configs/ppo_l5.yaml,
+     set: {learning_rate: 1.0e-4, n_steps: 2048, ent_coef: 0.0}}
+
+run_order: [A]
+gpus: [0, 1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

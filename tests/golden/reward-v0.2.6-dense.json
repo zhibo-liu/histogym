@@ -1,0 +1,1609 @@
+{
+  "seed": 4,
+  "tile_size": 128,
+  "n_steps": 200,
+  "source": "v0.1.1-trajectory.json",
+  "reward_mode": "dense",
+  "steps": [
+    {
+      "step": 1,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0547668549606761
+    },
+    {
+      "step": 2,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0547668549606761
+    },
+    {
+      "step": 3,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0547668549606761
+    },
+    {
+      "step": 4,
+      "reward": -0.048306228126306874,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0016937718736931284,
+      "phi": -1.0544281005859375
+    },
+    {
+      "step": 5,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0544281005859375
+    },
+    {
+      "step": 6,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0544281005859375
+    },
+    {
+      "step": 7,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0544281005859375
+    },
+    {
+      "step": 8,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0544281005859375
+    },
+    {
+      "step": 9,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0544281005859375
+    },
+    {
+      "step": 10,
+      "reward": -0.4783905029296875,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.4283905029296875,
+      "phi": -1.140106201171875
+    },
+    {
+      "step": 11,
+      "reward": 0.2625,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.3125,
+      "phi": -1.077606201171875
+    },
+    {
+      "step": 12,
+      "reward": -0.10651437031290341,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.056514370312903406,
+      "phi": -1.0889090752344557
+    },
+    {
+      "step": 13,
+      "reward": -0.7087022554312639,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.6587022554312638,
+      "phi": -1.2206495263207084
+    },
+    {
+      "step": 14,
+      "reward": 0.6087022554312638,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.6587022554312638,
+      "phi": -1.0889090752344557
+    },
+    {
+      "step": 15,
+      "reward": -0.7087022554312639,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.6587022554312638,
+      "phi": -1.2206495263207084
+    },
+    {
+      "step": 16,
+      "reward": 0.1980415267847147,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2480415267847147,
+      "phi": -1.1710412209637655
+    },
+    {
+      "step": 17,
+      "reward": -1.1261041361101243,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.0761041361101242,
+      "phi": -1.3862620481857904
+    },
+    {
+      "step": 18,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.3862620481857904
+    },
+    {
+      "step": 19,
+      "reward": 0.1699907955047431,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2199907955047431,
+      "phi": -1.3422638890848417
+    },
+    {
+      "step": 20,
+      "reward": 0.17178365967144954,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.22178365967144953,
+      "phi": -1.2979071571505518
+    },
+    {
+      "step": 21,
+      "reward": -0.2717836596714495,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.22178365967144953,
+      "phi": -1.3422638890848417
+    },
+    {
+      "step": 22,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.3422638890848417
+    },
+    {
+      "step": 23,
+      "reward": -0.2699907955047431,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.2199907955047431,
+      "phi": -1.3862620481857904
+    },
+    {
+      "step": 24,
+      "reward": 0.1507149482978421,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2007149482978421,
+      "phi": -1.346119058526222
+    },
+    {
+      "step": 25,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.346119058526222
+    },
+    {
+      "step": 26,
+      "reward": 0.11375155342289726,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.16375155342289727,
+      "phi": -1.3133687478416425
+    },
+    {
+      "step": 27,
+      "reward": -0.333899251395916,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.283899251395916,
+      "phi": -1.3701485981208257
+    },
+    {
+      "step": 28,
+      "reward": 0.9764484140314789,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 1.026448414031479,
+      "phi": -1.16485891531453
+    },
+    {
+      "step": 29,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.16485891531453
+    },
+    {
+      "step": 30,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.16485891531453
+    },
+    {
+      "step": 31,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.16485891531453
+    },
+    {
+      "step": 32,
+      "reward": -0.20030911040945337,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.15030911040945338,
+      "phi": -1.1949207373964206
+    },
+    {
+      "step": 33,
+      "reward": 0.5464364788388765,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.5964364788388765,
+      "phi": -1.0756334416286453
+    },
+    {
+      "step": 34,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.0756334416286453
+    },
+    {
+      "step": 35,
+      "reward": -0.6464364788388766,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.5964364788388765,
+      "phi": -1.1949207373964206
+    },
+    {
+      "step": 36,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.1949207373964206
+    },
+    {
+      "step": 37,
+      "reward": -1.243694022410201,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.193694022410201,
+      "phi": -1.4336595418784608
+    },
+    {
+      "step": 38,
+      "reward": 0.18698746846335218,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.23698746846335217,
+      "phi": -1.3862620481857904
+    },
+    {
+      "step": 39,
+      "reward": 0.1507149482978421,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2007149482978421,
+      "phi": -1.346119058526222
+    },
+    {
+      "step": 40,
+      "reward": -1.9990664828839688,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.9490664828839688,
+      "phi": -1.7359323551030157
+    },
+    {
+      "step": 41,
+      "reward": -0.24460062420269985,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.19460062420269986,
+      "phi": -1.7748524799435557
+    },
+    {
+      "step": 42,
+      "reward": -1.1757376002822217,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -1.1257376002822217,
+      "phi": -2.0
+    },
+    {
+      "step": 43,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 44,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 45,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 46,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 47,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 48,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 49,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 50,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 51,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 52,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 53,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 54,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 55,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 56,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 57,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 58,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 59,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 60,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 61,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 62,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 63,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 64,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 65,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 66,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 67,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 68,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 69,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 70,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 71,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 72,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 73,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 74,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 75,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 76,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 77,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 78,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 79,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 80,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 81,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 82,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 83,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 84,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 85,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 86,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 87,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 88,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 89,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 90,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 91,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 92,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 93,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 94,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 95,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 96,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 97,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 98,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 99,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 100,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 101,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 102,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 103,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 104,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 105,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 106,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 107,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 108,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 109,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 110,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 111,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 112,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 113,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 114,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 115,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 116,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 117,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 118,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 119,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 120,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 121,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 122,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 123,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 124,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 125,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 126,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 127,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 128,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 129,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 130,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 131,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 132,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 133,
+      "reward": 1.2147215541176093,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 1.2647215541176093,
+      "phi": -1.7470556891764781
+    },
+    {
+      "step": 134,
+      "reward": -0.2740053409567233,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.2240053409567233,
+      "phi": -1.7918567573678228
+    },
+    {
+      "step": 135,
+      "reward": 0.17400534095672332,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2240053409567233,
+      "phi": -1.7470556891764781
+    },
+    {
+      "step": 136,
+      "reward": -0.2771666171948139,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.2271666171948139,
+      "phi": -1.792489012615441
+    },
+    {
+      "step": 137,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.792489012615441
+    },
+    {
+      "step": 138,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.792489012615441
+    },
+    {
+      "step": 139,
+      "reward": -0.2647751170721379,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.21477511707213792,
+      "phi": -1.8354440360298685
+    },
+    {
+      "step": 140,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.8354440360298685
+    },
+    {
+      "step": 141,
+      "reward": -0.2765448843242679,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.2265448843242679,
+      "phi": -1.880753012894722
+    },
+    {
+      "step": 142,
+      "reward": 0.15317591680202974,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.20317591680202973,
+      "phi": -1.8401178295343161
+    },
+    {
+      "step": 143,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.8401178295343161
+    },
+    {
+      "step": 144,
+      "reward": -0.2531759168020297,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.20317591680202973,
+      "phi": -1.880753012894722
+    },
+    {
+      "step": 145,
+      "reward": -0.26539685070323776,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.21539685070323777,
+      "phi": -1.9238323830353696
+    },
+    {
+      "step": 146,
+      "reward": 2.37006639138567,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 2.42006639138567,
+      "phi": -1.4398191047582356
+    },
+    {
+      "step": 147,
+      "reward": 0.1586377008299889,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2086377008299889,
+      "phi": -1.3980915645922378
+    },
+    {
+      "step": 148,
+      "reward": -2.2601313247103914,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -2.2101313247103915,
+      "phi": -1.8401178295343161
+    },
+    {
+      "step": 149,
+      "reward": -0.2973586934308314,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.2473586934308314,
+      "phi": -1.8895895682204824
+    },
+    {
+      "step": 150,
+      "reward": 0.12812876511972832,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.1781287651197283,
+      "phi": -1.8539638151965367
+    },
+    {
+      "step": 151,
+      "reward": -0.3151515139172078,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.2651515139172078,
+      "phi": -1.9069941179799783
+    },
+    {
+      "step": 152,
+      "reward": 0.21515151391720783,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.2651515139172078,
+      "phi": -1.8539638151965367
+    },
+    {
+      "step": 153,
+      "reward": 0.11204810061372754,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.16204810061372754,
+      "phi": -1.8215541950737912
+    },
+    {
+      "step": 154,
+      "reward": -0.21204810061372753,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.16204810061372754,
+      "phi": -1.8539638151965367
+    },
+    {
+      "step": 155,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -1.8539638151965367
+    },
+    {
+      "step": 156,
+      "reward": -0.7801809240173163,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": -0.7301809240173163,
+      "phi": -2.0
+    },
+    {
+      "step": 157,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 158,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 159,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 160,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 161,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 162,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 163,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 164,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 165,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 166,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 167,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 168,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 169,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 170,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 171,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 172,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 173,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 174,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 175,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 176,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 177,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 178,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 179,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 180,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 181,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 182,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 183,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 184,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 185,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 186,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 187,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 188,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 189,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 190,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 191,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 192,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 193,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 194,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 195,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 196,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 197,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 198,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 199,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    },
+    {
+      "step": 200,
+      "reward": -0.05,
+      "overlap": 0.0,
+      "terminated": false,
+      "shaping": 0.0,
+      "phi": -2.0
+    }
+  ]
+}

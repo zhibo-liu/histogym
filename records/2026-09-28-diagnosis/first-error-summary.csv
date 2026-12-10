@@ -1,0 +1,17 @@
+what,n,frac,had_good_option,no_good_option,actions,opt_sets
+val det 失败 episode（3 seeds）,42,1.000,,,,
+category=had_good_option,13,0.310,,,,
+category=no_good_option,25,0.595,,,,
+category=never_left_good,1,0.024,,,,
+category=start_not_good,3,0.071,,,,
+first_error k=0,25,0.595,0.000,25.000,ZOOM_IN:25,
+first_error k=1,9,0.214,9.000,0.000,ZOOM_IN:9,
+first_error k=2,2,0.048,2.000,0.000,ZOOM_IN:1 DOWN:1,
+first_error k=3,2,0.048,2.000,0.000,RIGHT:1 ZOOM_IN:1,
+first_error k=4,0,0.000,0.000,0.000,,
+bfs_first_error k=0,1,0.024,,,DOWN:1,ZOOM_IN:1
+bfs_first_error k=1,1,0.024,,,LEFT:1,DOWN ZOOM_IN:1
+bfs_first_error k=2,27,0.643,,,ZOOM_IN:23 DOWN:2 UP:1 LEFT:1,UP:7 | DOWN RIGHT:6 | UP RIGHT:5 | UP LEFT:3 | UP ZOOM_IN:2 | RIGHT:2 | DOWN:1 | ZOOM_IN:1
+bfs_first_error k=3,8,0.190,,,LEFT:4 RIGHT:2 DOWN:1 ZOOM_IN:1,DOWN ZOOM_IN:4 | DOWN:2 | UP:1 | RIGHT ZOOM_IN:1
+bfs_first_error k=4,5,0.119,,,ZOOM_IN:2 UP:2 RIGHT:1,DOWN RIGHT:2 | DOWN:2 | LEFT:1
+never_left_good 且结束在 k=4,0,0.000,,,,

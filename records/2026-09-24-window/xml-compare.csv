@@ -1,0 +1,9 @@
+slide,cplus_name,label,n_poly_c16,n_poly_cplus,area_c16_mm2,area_cplus_mm2,iou,note
+tumor_091,random_slide_197,micro,7,7,2.845722,2.845722,1.0,
+tumor_084,random_slide_139,macro,54,55,1.931153,2.734763,0.7061,
+tumor_075,random_slide_178,macro,29,29,2.858092,2.858092,1.0,
+tumor_082,,,,,,,,not in name-convert
+tumor_107,random_slide_55,micro,5,5,0.380891,0.380891,1.0,
+tumor_081,random_slide_263,micro,1,1,0.029427,0.029427,1.0,
+tumor_087,random_slide_260,micro,11,11,0.205591,0.205591,1.0,
+tumor_093,random_slide_39,micro,1,1,0.22332,0.22332,1.0,

@@ -1,0 +1,9 @@
+# v0.3.2（任务书 29 步骤 3）：DQN 只放算法特有键，env 键从 configs/ppo_l*.yaml 合并
+# （scripts/train_agent.py --algo dqn --config configs/ppo_l5.yaml）。其余超参 SB3 默认
+# （lr 1e-4、batch 32、γ 0.99、ε 1.0 → 0.05），不调（任务书 29 §0「不做」）。
+buffer_size: 100000
+learning_starts: 5000
+train_freq: 4
+target_update_interval: 1000
+exploration_fraction: 0.2
+policy_kwargs: {net_arch: [256, 256]}   # 与 PPO 相同（28-A）

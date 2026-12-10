@@ -1,0 +1,25 @@
+name: historl
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu124
+      - --extra-index-url https://pypi.org/simple    # TUNA 镜像缺 gymnasium，用官方源兜底
+      - torch==2.5.1
+      - torchvision==0.20.1
+      - gymnasium>=1.0
+      - stable-baselines3[extra]>=2.4
+      - openslide-python>=1.4
+      - openslide-bin
+      - shapely>=2.0
+      - opencv-python-headless
+      - h5py
+      - pandas
+      - matplotlib
+      - tensorboard
+      - pyyaml
+      - tqdm
+      - pytest
+      - nbstripout

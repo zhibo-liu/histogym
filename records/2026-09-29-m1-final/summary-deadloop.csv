@@ -1,0 +1,10 @@
+encoder,seed,det_fail,loop,frac,tiles_viewed_fail_median
+resnet50,0,47,13,0.277,8.0
+resnet50,1,59,22,0.373,8.0
+resnet50,2,54,14,0.259,8.0
+gigapath-flash,0,48,2,0.042,11.0
+gigapath-flash,1,49,10,0.204,8.0
+gigapath-flash,2,62,29,0.468,6.0
+virchow2,0,45,31,0.689,5.0
+virchow2,1,43,14,0.326,6.0
+virchow2,2,46,20,0.435,6.0

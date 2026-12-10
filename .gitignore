@@ -1,0 +1,21 @@
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+build/
+dist/
+.DS_Store
+
+# data, caches and experiment outputs stay outside the repository
+/data
+/runs
+/results
+/videos
+/tmp
+*.h5
+*.pth
+*.pt
+*.pkl
+*.zip
+*.tfevents*
+/release-archives

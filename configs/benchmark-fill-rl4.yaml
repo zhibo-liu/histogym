@@ -1,0 +1,17 @@
+# 46-C 的补尾：DQN × L6 × seed 1（主驱动被停掉以免与 benchmark-fill-rl2.yaml 重复启动 rppo / qrdqn / dqn L8、L9）。
+name: fill-rl4
+algos: [dqn]
+encoders: [virchow2]
+levels: [6]
+seeds: [1]
+total_timesteps: 500000
+set: {feature_store_mode: mmap}
+configs:
+  6: configs/curve/ppo_l6.yaml
+run_order: [dqn]
+gpus: [0, 1]
+per_gpu: 10
+budget: 20
+reserve: 8
+mem_gb:
+  dqn: {virchow2: 18}

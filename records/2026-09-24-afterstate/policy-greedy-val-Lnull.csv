@@ -1,0 +1,9 @@
+slide,split,label,levels,z_target,tau,episode,window,steps,return,success,n_shaping_nonneg,tiles_viewed,bfs_states_expanded,bfs_states_seen,bfs_seconds,bfs_plan_len
+tumor_008,val,itc,,17,0.05,0,10 0 0,13,14.656153,1,9,12,,,,
+tumor_009,val,macro,,17,0.5,0,10 0 0,10,14.578464,1,9,10,,,,
+tumor_043,val,itc,,17,0.05,0,10 0 0,14,14.535004,1,9,15,,,,
+tumor_087,val,micro,,16,0.1,0,9 0 0,12,14.4,1,10,13,,,,
+tumor_093,val,micro,,16,0.1,0,9 0 0,12,14.448347,1,9,12,,,,
+tumor_101,val,macro,,17,0.5,0,10 0 0,9,14.55,1,7,10,,,,
+tumor_102,val,macro,,17,0.5,0,10 0 0,9,14.55,1,8,10,,,,
+tumor_108,val,macro,,16,0.5,0,9 0 0,8,14.6,1,7,9,,,,

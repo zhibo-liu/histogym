@@ -1,0 +1,30 @@
+# 46-C 的加速副本：只含 QR-DQN × gigapath-flash（非 mmap），与 fill-rl2 的 RecurrentPPO 并行。
+# v0.3.19（任务书 46-C）：DQN / RecurrentPPO（virchow2）与 QR-DQN（gigapath-flash，补充表 SI 那一行）
+# × L ∈ {2, 4, 6, 8, 9} × seeds 0–2 × 500k = 45 个 run。其余设置同 benchmark-main.yaml（algo_*.yaml 超参）。
+# virchow2 的 run 加 feature_store_mode: mmap；gigapath-flash 没有 mmap 的 npy 缓存，沿用默认内存模式。
+# run 名 main-<algo>-<enc>-l<L>-s<k>（L2/4/6/8/9 在 31/29 的 main 网格里没有，不重名）。
+# scripts/benchmark.py --grid configs/benchmark-fill-rl.yaml {--dry_run | --run | --collect}
+name: fill-rl5
+algos: [qrdqn]
+encoders: [gigapath-flash]
+levels: [2, 4, 6, 8, 9]
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {}
+configs:
+  2: configs/curve/ppo_l2.yaml
+  4: configs/curve/ppo_l4.yaml
+  6: configs/curve/ppo_l6.yaml
+  8: configs/curve/ppo_l8.yaml
+  9: configs/curve/ppo_l9.yaml
+run_order: [qrdqn]
+gpus: [0, 1]
+per_gpu: 10
+budget: 45
+reserve: 8
+# mmap 后特征不进私有内存：DQN 带回放缓冲，按 29 的实测（virchow2 14.2 GB 含 ≈10 GB 特征）上取 18；
+# RecurrentPPO 同 PPO mmap 的 10 再加 LSTM 余量 12；QR-DQN × gigapath-flash（非 mmap）沿用 main 的 18。
+mem_gb:
+  dqn:   {virchow2: 18}
+  rppo:  {virchow2: 12}
+  qrdqn: {gigapath-flash: 18}

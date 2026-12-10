@@ -1,0 +1,11 @@
+run,entropy_first_below_0.1,frac_evals_below,entropy_last,entropy_mean_last10,policy_entropy_analytic_last,sto_success_rate,det_success_rate
+main-ppo-virchow2-l7-s0,,0.0000,1.0018,1.1024,0.7209,0.0828,0.0375
+main-ppo-virchow2-l7-s1,,0.0000,1.3186,1.3191,0.7478,0.1875,0.0750
+main-ppo-virchow2-l7-s2,80000,0.7000,-0.0000,0.0046,0.0007,0.0000,0.0000
+main-ppo-virchow2-l7-s3,40064,0.9400,-0.0000,0.0000,0.0000,0.0000,0.0000
+main-ppo-virchow2-l7-s4,,0.0000,1.7022,1.5915,0.8366,0.1875,0.0625
+main-ppo-virchow2-lfull-s0,40064,0.0200,0.1650,0.2041,0.1498,0.0000,0.0000
+main-ppo-virchow2-lfull-s1,320000,0.0400,0.2338,0.4526,0.0442,0.0000,0.0000
+main-ppo-virchow2-lfull-s2,450048,0.0200,0.2121,0.3596,0.0367,0.0000,0.0000
+main-ppo-virchow2-lfull-s3,,0.0000,1.0056,0.8354,0.5234,0.0000,0.0000
+main-ppo-virchow2-lfull-s4,,0.0000,0.9635,0.5127,0.3223,0.0000,0.0000

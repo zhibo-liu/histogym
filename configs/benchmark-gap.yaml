@@ -1,0 +1,97 @@
+# v0.3.8（任务书 34；06 §17.2 审稿人硬问题 2、§17.3 I2 / I3 / I9）：空档期补充实验网格。
+# scripts/benchmark.py --grid configs/benchmark-gap.yaml {--dry_run | --run [--groups D] | --collect}
+# 机制沿用 32 的 expand_ablation；run 名 gap-<group>-<variant>-s<seed>（C 组给 32 的 F 组补 seed 的
+# 条目用 `name` 沿用 abl-F-…）。全部 c16 全量 × virchow2 × net_arch [256, 256] × 500k（F 1.5M）。
+name: gap
+ablation: true
+name_prefix: gap
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+# 所有条目共用：特征走内存映射（34-B；逐位相等，只省内存）
+set: {feature_store_mode: mmap}
+extra:
+  # ---- D 塌缩诊断：ent_coef 0.01 / sparse × L ∈ {6, 7, full}；两者叠加 × full ----
+  - {group: D, variant: ent-l6,        config: configs/curve/ppo_l6.yaml, set: {ent_coef: 0.01}}
+  - {group: D, variant: ent-l7,        config: configs/ppo_l7.yaml,       set: {ent_coef: 0.01}}
+  - {group: D, variant: ent-lfull,     config: configs/ppo_lnull.yaml,    set: {ent_coef: 0.01}}
+  - {group: D, variant: sparse-l6,     config: configs/curve/ppo_l6.yaml, set: {reward_mode: sparse}}
+  - {group: D, variant: sparse-l7,     config: configs/ppo_l7.yaml,       set: {reward_mode: sparse}}
+  - {group: D, variant: sparse-lfull,  config: configs/ppo_lnull.yaml,    set: {reward_mode: sparse}}
+  - {group: D, variant: entsparse-lfull, config: configs/ppo_lnull.yaml,
+     set: {ent_coef: 0.01, reward_mode: sparse}}
+  # ---- C 难度曲线：L=2、L=9 × 3 seeds；L=4 / 6 / 8 补 seeds 3、4（run 名沿用 32 的 abl-F-…）----
+  - {group: C, variant: l2, config: configs/curve/ppo_l2.yaml}
+  - {group: C, variant: l9, config: configs/curve/ppo_l9.yaml}
+  - {group: C, variant: l4, config: configs/curve/ppo_l4.yaml, seeds: [3, 4], name: "abl-F-l4-s{seed}"}
+  - {group: C, variant: l6, config: configs/curve/ppo_l6.yaml, seeds: [3, 4], name: "abl-F-l6-s{seed}"}
+  - {group: C, variant: l8, config: configs/curve/ppo_l8.yaml, seeds: [3, 4], name: "abl-F-l8-s{seed}"}
+  # ---- E 四象限 zoom × L ∈ {3, 4, 6, 7, full}（L=5 是 32 的 abl-H-quad）----
+  - {group: E, variant: quad-l3,    config: configs/ppo_l3.yaml,       set: {action_set: quad}}
+  - {group: E, variant: quad-l4,    config: configs/curve/ppo_l4.yaml, set: {action_set: quad}}
+  - {group: E, variant: quad-l6,    config: configs/curve/ppo_l6.yaml, set: {action_set: quad}}
+  - {group: E, variant: quad-l7,    config: configs/ppo_l7.yaml,       set: {action_set: quad}}
+  - {group: E, variant: quad-lfull, config: configs/ppo_lnull.yaml,    set: {action_set: quad}}
+  # ---- F SFL 1.5M：32 的 abl-E-sfl 同 config（sfl.levels 钉住 32 的八档：窗口表 34-C 起多了 L=2）；
+  #      500k / 1M 时刻各存一个 checkpoint，离线评 full / L7 / L3 ----
+  - group: F
+    variant: sfl-1500k
+    config: configs/ppo_l5.yaml
+    total_timesteps: 1500000
+    set:
+      sfl: {k: 8, auto_mix: 0.05, levels: [3, 4, 5, 6, 7, 8, 9, "null"]}
+      max_step_by_levels: {"3": 20, "4": 20, "5": 20, "6": 28, "7": 36, "8": 40, "9": 44, "null": 48}
+      save_at: [500000, 1000000]
+    evals:
+      - {tag: lfull, config: configs/ppo_lnull.yaml}
+      - {tag: l7, config: configs/ppo_l7.yaml}
+      - {tag: l3, config: configs/ppo_l3.yaml}
+      - {tag: lfull-t500k,  config: configs/ppo_lnull.yaml, checkpoint: t500000}
+      - {tag: lfull-t1000k, config: configs/ppo_lnull.yaml, checkpoint: t1000000}
+      - {tag: l7-t500k,     config: configs/ppo_l7.yaml,    checkpoint: t500000}
+      - {tag: l7-t1000k,    config: configs/ppo_l7.yaml,    checkpoint: t1000000}
+      - {tag: l5-t500k,     config: configs/ppo_l5.yaml,    checkpoint: t500000}
+      - {tag: l5-t1000k,    config: configs/ppo_l5.yaml,    checkpoint: t1000000}
+  # ---- G dagger-bfs（29，virchow2）初始化 PPO × L ∈ {7, full} ----
+  - {group: G, variant: dagger-init-l7, config: configs/ppo_l7.yaml,
+     init_from: "runs/*-dagger-bfs-virchow2-l7-s{seed}/checkpoint/*_final.zip"}
+  - {group: G, variant: dagger-init-lfull, config: configs/ppo_lnull.yaml,
+     init_from: "runs/*-dagger-bfs-virchow2-lfull-s{seed}/checkpoint/*_final.zip"}
+
+# --collect 时并排的基线（已有 eval-final.csv，不重评）
+baselines:
+  # D：主表 L7 / full，32 的 L6（均 seeds 0–2）
+  - {group: D, variant: main-l6,    run: "abl-F-l6-s{seed}"}
+  - {group: D, variant: main-l7,    run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: D, variant: main-lfull, run: "main-ppo-virchow2-lfull-s{seed}"}
+  # C：32 的 L4 / 6 / 8 的 seeds 0–2（kind 写 abl，与本书补的 3、4 并成 5 seeds 一格）；主表四档 5 seeds
+  - {group: C, variant: l4, kind: abl, run: "abl-F-l4-s{seed}"}
+  - {group: C, variant: l6, kind: abl, run: "abl-F-l6-s{seed}"}
+  - {group: C, variant: l8, kind: abl, run: "abl-F-l8-s{seed}"}
+  - {group: C, variant: l3,    seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-l3-s{seed}"}
+  - {group: C, variant: l5,    seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: C, variant: l7,    seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: C, variant: lfull, seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-lfull-s{seed}"}
+  # E：seven 动作集的同档基线（seeds 0–2）+ 32 的 quad L5
+  - {group: E, variant: seven-l3,    run: "main-ppo-virchow2-l3-s{seed}"}
+  - {group: E, variant: seven-l4,    run: "abl-F-l4-s{seed}"}
+  - {group: E, variant: seven-l5,    run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: E, variant: seven-l6,    run: "abl-F-l6-s{seed}"}
+  - {group: E, variant: seven-l7,    run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: E, variant: seven-lfull, run: "main-ppo-virchow2-lfull-s{seed}"}
+  - {group: E, variant: quad-l5, kind: abl, run: "abl-H-quad-s{seed}"}
+  # G：PPO 直训
+  - {group: G, variant: main-l7,    run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: G, variant: main-lfull, run: "main-ppo-virchow2-lfull-s{seed}"}
+baseline_seeds: [0, 1, 2]
+
+run_order: [D, C, E, F, G]
+gpus: [0, 1]
+per_gpu: 10          # 34-B：两卡 20 路上限；实际并发由内存预算定
+budget: 100          # GB，不变
+reserve: 8
+# 单 run 估算内存（GB）。mmap 行 = 34-B 冒烟实测峰值 RSS 9.5 GB 上取整（其中进程私有 8.5 GB 是
+# 98 + 47 × 2 张切片的 bundle，不是特征）；ram 行沿用主表
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

@@ -1,0 +1,48 @@
+# v0.3.10（任务书 36-G）：第二器官 PANDA 前列腺活检（Radboud 500 张，train 350 / val 150；mask → 多边形标注，
+# 半自动标签，CC BY-SA-NC 4.0）。从 configs/curve/ppo_l6.yaml / configs/ppo_lnull.yaml 复制，只改数据、
+# target_offset、τ、max_step、编码器、步数；其余 PPO 超参与主表逐字相同。
+# 窗口 L = 4（起点视野 8 tile ≈ 1 mm；目标层 0.486 µm/px，与 C16 目标层同尺度，同一 L 同物理视野）。
+# τ 与 max_step 是 PANDA train 上按 06 §4 规则算的值，见 records/2026-10-13-panda-subset/windows/panda-rules.md。
+name: panda_ppo_l4  # 输出目录：runs/<date>-<name>/{log,checkpoint}/
+data_root: data/panda-500
+split_csv: splits/panda.csv
+tile_size: 256            # 06 §1：z_target 上一个 tile ≈ 124 µm
+obs_size: 128             # pixel 观测缩到 128 喂 CNN；feature 模式无关
+target_offset: 0          # z_target = z_max（Kaggle 发布件 0.486 µm/px ≈ 20×；06 §19.6 M1）。C16 是 1
+result_path: ./results
+
+total_timesteps: 500000
+n_steps: 128
+batch_size: 64
+n_epochs: 3
+learning_rate: 3.0e-4
+gamma: 0.99
+gae_lambda: 0.95
+clip_range: 0.2
+# 成功终止 + 稀疏奖励（04 §5）
+success_reward: 10.0
+step_penalty: 0.05
+tau_by_class: {lo: 0.1, mid: 0.5, hi: 0.5}   # 06 §4 规则在 PANDA train 上算（36-D）；档 = cancer_frac 三分位
+max_step: 20               # clamp(4 × median(BFS), 20, 100)，PANDA train 可解窗口（36-D）
+# 势函数 shaping（04 §6，06 §5）
+reward_mode: dense
+shaping_weight: 5.0
+shaping_dist_cap: 16
+gamma_shaping: 1.0
+# 窗口（06 §3）
+levels: 4             # null = full（整张切片）；数字 = 窗口跨的层数
+start: whole             # full 从整张缩略图起步（06 §15.4 G2）；数字 L 不受影响
+windows_csv: splits/panda-solvable.csv        # 训练 reset 从可解窗口里均匀抽
+eval_windows: splits/panda-eval-windows.csv   # 评估按固定窗口表轮询（val 每张每档 K=1）
+bundle_cache: 16          # 同时打开的 OpenSlide 句柄上限（06 §12）
+# 特征观测（06 §7）：缓存在 <feature_root>/<encoder>-t<tile>-o<offset>/<slide>.h5
+obs_mode: feature
+obs_context: afterstate   # 六个动作落点的特征进观测（06 §13.2）
+feature_root: ~/data/features/historl-panda
+encoder: virchow2
+check_freq: 1000
+seed: 0
+verbose: 1
+eval_freq: 10000
+# 与主表同一 net_arch
+policy_kwargs: {net_arch: [256, 256]}

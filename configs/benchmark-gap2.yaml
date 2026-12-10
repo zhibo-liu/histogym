@@ -1,0 +1,45 @@
+# v0.3.9（任务书 35 A 组；06 §18 J3）：ent_coef 0.01 的完整难度曲线。
+# scripts/benchmark.py --grid configs/benchmark-gap2.yaml {--dry_run | --run | --collect --md}
+# 机制同 benchmark-gap.yaml；run 名 gap2-A-ent-l<L>-s<seed>。c16 全量 × virchow2 × 500k × seeds 0–2。
+# L=6 / 7 / full 的 ent_coef 0.01 复用 34-D 的 gap-D-ent-l{6,7,full}-s{0..2}（基线条目，不重跑）；
+# ent_coef 0 的整条曲线 = 34-C（主表 + abl-F + gap-C），同样作为基线条目引用。
+name: gap2
+ablation: true
+name_prefix: gap2
+encoder: virchow2
+seeds: [0, 1, 2]
+total_timesteps: 500000
+set: {feature_store_mode: mmap}
+extra:
+  - {group: A, variant: ent-l2, config: configs/curve/ppo_l2.yaml, set: {ent_coef: 0.01}}
+  - {group: A, variant: ent-l3, config: configs/ppo_l3.yaml,       set: {ent_coef: 0.01}}
+  - {group: A, variant: ent-l4, config: configs/curve/ppo_l4.yaml, set: {ent_coef: 0.01}}
+  - {group: A, variant: ent-l5, config: configs/ppo_l5.yaml,       set: {ent_coef: 0.01}}
+  - {group: A, variant: ent-l8, config: configs/curve/ppo_l8.yaml, set: {ent_coef: 0.01}}
+  - {group: A, variant: ent-l9, config: configs/curve/ppo_l9.yaml, set: {ent_coef: 0.01}}
+
+baselines:
+  # ent_coef 0.01 的 L=6 / 7 / full：34-D
+  - {group: A, variant: ent-l6,    run: "gap-D-ent-l6-s{seed}"}
+  - {group: A, variant: ent-l7,    run: "gap-D-ent-l7-s{seed}"}
+  - {group: A, variant: ent-lfull, run: "gap-D-ent-lfull-s{seed}"}
+  # ent_coef 0 的难度曲线（34-C 口径：主表四档 5 seeds；L=4 / 6 / 8 五 seeds；L=2 / 9 三 seeds）
+  - {group: A, variant: l2, run: "gap-C-l2-s{seed}"}
+  - {group: A, variant: l3,    seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-l3-s{seed}"}
+  - {group: A, variant: l4,    seeds: [0, 1, 2, 3, 4], run: "abl-F-l4-s{seed}"}
+  - {group: A, variant: l5,    seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: A, variant: l6,    seeds: [0, 1, 2, 3, 4], run: "abl-F-l6-s{seed}"}
+  - {group: A, variant: l7,    seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: A, variant: l8,    seeds: [0, 1, 2, 3, 4], run: "abl-F-l8-s{seed}"}
+  - {group: A, variant: l9, run: "gap-C-l9-s{seed}"}
+  - {group: A, variant: lfull, seeds: [0, 1, 2, 3, 4], run: "main-ppo-virchow2-lfull-s{seed}"}
+baseline_seeds: [0, 1, 2]
+
+run_order: [A]
+gpus: [0, 1]
+per_gpu: 10
+budget: 100
+reserve: 8
+mem_gb:
+  c16: {virchow2: 25}
+  mmap: {virchow2: 10, default: 10}

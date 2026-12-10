@@ -1,0 +1,101 @@
+# v0.3.5（任务书 32 步骤 2；06 §3.2、§5、§7、§15.3 F6 / F11–F14、§15.4 G3）：消融网格。
+# scripts/benchmark.py --grid configs/benchmark-ablation.yaml {--dry_run | --run | --collect}
+# 每项 = 一组 run（× seeds），run 名 abl-<group>-<variant>-s<seed>；`set` 写全与基准 config 的差异键。
+# A 组（跨中心）只是推理，不在这里：scripts/eval_cross_center.py。
+name: ablation
+ablation: true
+encoder: virchow2            # E*（28 报告「最佳编码器: virchow2」）
+seeds: [0, 1, 2]
+total_timesteps: 500000
+extra:
+  # ---- B 奖励（06 §5）：c16 × E* × L=5，基准 = 主表 dense / c=0.05 / γ_s=1 ----
+  - {group: B, variant: c0,     config: configs/ppo_l5.yaml, set: {step_penalty: 0.0}}
+  - {group: B, variant: sparse, config: configs/ppo_l5.yaml, set: {reward_mode: sparse}}
+  - {group: B, variant: gs099,  config: configs/ppo_l5.yaml, set: {gamma_shaping: 0.99}}
+  # 随机奖励对照：shaping 项换成 N(0, σ)，σ = c16 train L=5 全部可解窗口 bfs 最短路上
+  # shaping 的标准差（1185 窗口 6803 步，均值 0.871，std 0.8955；报告 §2）
+  - {group: B, variant: random, config: configs/ppo_l5.yaml,
+     set: {reward_mode: random, shaping_noise_sigma: 0.8955}}
+  # ---- C 编码器（06 §7、§16.1 H6）：七个编码器全在 mini32 × L=5 ----
+  - {group: C, variant: resnet50,       config: configs/mini32/ppo_l5.yaml, encoder: resnet50,       dataset: mini32}
+  - {group: C, variant: gigapath-flash, config: configs/mini32/ppo_l5.yaml, encoder: gigapath-flash, dataset: mini32}
+  - {group: C, variant: virchow2,       config: configs/mini32/ppo_l5.yaml, encoder: virchow2,       dataset: mini32}
+  - {group: C, variant: uni2-h,         config: configs/mini32/ppo_l5.yaml, encoder: uni2-h,         dataset: mini32}
+  - {group: C, variant: h-optimus-0,    config: configs/mini32/ppo_l5.yaml, encoder: h-optimus-0,    dataset: mini32}
+  - {group: C, variant: phikon-v2,      config: configs/mini32/ppo_l5.yaml, encoder: phikon-v2,      dataset: mini32}
+  - {group: C, variant: midnight,       config: configs/mini32/ppo_l5.yaml, encoder: midnight,       dataset: mini32}
+  # ---- D 观测：无 afterstate；pos-only（特征全零，位置泄漏防线） ----
+  - {group: D, variant: noctx,   config: configs/ppo_l5.yaml, set: {obs_context: null}}
+  - {group: D, variant: posonly, config: configs/ppo_l5.yaml, set: {feature_zero: true}}
+  # ---- E 课程：E1 固定接力 3 → 5 → 7 → full 各 125k；E2 SFL 可学习性采样单段 500k ----
+  - group: E
+    variant: relay
+    segment_timesteps: 125000
+    relay:
+      - {L: 3, config: configs/ppo_l3.yaml}
+      - {L: 5, config: configs/ppo_l5.yaml}
+      - {L: 7, config: configs/ppo_l7.yaml}
+      - {L: null, config: configs/ppo_lnull.yaml}
+    evals:          # 默认评估 = 末段模型在 full；另在 L=5 / 7 / 3 上各评一次，各段模型在自己的 L 上评
+      - {tag: l5, config: configs/ppo_l5.yaml}
+      - {tag: l7, config: configs/ppo_l7.yaml}
+      - {tag: l3, config: configs/ppo_l3.yaml}
+      - {tag: seg-l3, config: configs/ppo_l3.yaml, model_run: "abl-E-relayseg-l3-s{seed}"}
+      - {tag: seg-l5, config: configs/ppo_l5.yaml, model_run: "abl-E-relayseg-l5-s{seed}"}
+      - {tag: seg-l7, config: configs/ppo_l7.yaml, model_run: "abl-E-relayseg-l7-s{seed}"}
+  - group: E
+    variant: sfl
+    config: configs/ppo_l5.yaml       # 训练时 callback 在 L=5 的固定窗口上评；默认离线评估也是 L=5
+    set:
+      # histogym/curriculum.py；某档抽成 0 → 5% 均匀混合（任务书 §3 #6）；levels 钉住 32 当时的八档
+      # （窗口表 34-C 起多了 L=2；35-0，不重跑）
+      sfl: {k: 8, auto_mix: 0.05, levels: [3, 4, 5, 6, 7, 8, 9, "null"]}
+      max_step_by_levels: {"3": 20, "4": 20, "5": 20, "6": 28, "7": 36, "8": 40, "9": 44, "null": 48}
+    evals:
+      - {tag: lfull, config: configs/ppo_lnull.yaml}
+      - {tag: l7, config: configs/ppo_l7.yaml}
+      - {tag: l3, config: configs/ppo_l3.yaml}
+  # ---- F 难度曲线（06 §15.4 G3）：L ∈ {4, 6, 8}，与主表 3 / 5 / 7 / full 拼 ----
+  - {group: F, variant: l6, config: configs/curve/ppo_l6.yaml}
+  - {group: F, variant: l8, config: configs/curve/ppo_l8.yaml}
+  - {group: F, variant: l4, config: configs/curve/ppo_l4.yaml}
+  # ---- G L=full 随机起点（F6）：默认评估 = 随机起点；另按主表口径（固定从缩略图起步）评一次 ----
+  - group: G
+    variant: randstart
+    config: configs/ppo_lnull.yaml
+    set: {random_start: true}
+    evals:
+      - {tag: fixed, set: {random_start: false}}
+  # ---- H 四象限 zoom（F12）----
+  - {group: H, variant: quad, config: configs/ppo_l5.yaml, set: {action_set: quad}}
+  # ---- I 声明式终止（F13）----
+  - {group: I, variant: declare, config: configs/ppo_l5.yaml, set: {terminate_on: declare}}
+
+# --collect 时并排的主表基线（已有 runs/<dir>/eval-final.csv，不重评）：run 名里 {seed} 展开
+baselines:
+  - {group: B, variant: main-dense, run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: D, variant: main-afterstate, run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: E, variant: main-l5, tag: l5, run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: E, variant: main-full, tag: lfull, run: "main-ppo-virchow2-lfull-s{seed}"}
+  - {group: E, variant: main-l7, tag: l7, run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: E, variant: main-l3, tag: l3, run: "main-ppo-virchow2-l3-s{seed}"}
+  - {group: F, variant: l3, run: "main-ppo-virchow2-l3-s{seed}"}
+  - {group: F, variant: l5, run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: F, variant: l7, run: "main-ppo-virchow2-l7-s{seed}"}
+  - {group: F, variant: lfull, run: "main-ppo-virchow2-lfull-s{seed}"}
+  - {group: G, variant: main-full, tag: fixed, run: "main-ppo-virchow2-lfull-s{seed}"}
+  - {group: H, variant: main-seven, run: "main-ppo-virchow2-l5-s{seed}"}
+  - {group: I, variant: main-touch, run: "main-ppo-virchow2-l5-s{seed}"}
+baseline_seeds: [0, 1, 2]     # 与消融同为 3 seeds；主表 5 seeds 的数另见 results/main-cells.csv
+
+# --run 的启动顺序：c16 的大 run 按组序，mini32 的 C 组一条隔一条插进去
+run_order: [F, B, H, I, G, D, E]
+interleave: C
+gpus: [0, 1]
+per_gpu: 5
+budget: 100          # GB（06 §16.1 H4）
+reserve: 8
+# 单 run 估算内存（GB）：c16 沿用主表（virchow2 25）；mini32 只有 24 + 8 张，按 32-B 冒烟实测上取整
+mem_gb:
+  c16: {virchow2: 25}
+  mini32: {default: 8}

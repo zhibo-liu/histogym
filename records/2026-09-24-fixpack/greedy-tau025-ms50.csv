@@ -1,0 +1,9 @@
+slide,split,levels,z_target,tau,episode,steps,return,success,n_shaping_nonneg,bfs_states_expanded,bfs_states_seen,bfs_seconds,bfs_plan_len
+tumor_091,train,,16,0.25,0,10,14.5,1,9,,,,
+tumor_084,train,,17,0.25,0,12,14.517943,1,10,,,,
+tumor_075,train,,17,0.25,0,12,14.4,1,9,,,,
+tumor_082,train,,18,0.25,0,12,14.4,1,10,,,,
+tumor_107,train,,17,0.25,0,12,14.4,1,10,,,,
+tumor_081,train,,17,0.25,0,15,14.25,1,12,,,,
+tumor_087,val,,17,0.25,0,14,14.3,1,11,,,,
+tumor_093,val,,17,0.25,0,15,14.298347,1,11,,,,

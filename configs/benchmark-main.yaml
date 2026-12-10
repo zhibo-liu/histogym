@@ -1,0 +1,45 @@
+# v0.3.2（任务书 29 步骤 4 + §5；06 §10、§15.3 F5/F10、§15.4 G1）：主表网格。
+# scripts/benchmark.py --grid configs/benchmark-main.yaml {--dry_run | --run | --collect}
+name: main
+algos: [ppo, dqn, qrdqn, rppo]                 # F10：QR-DQN 替换 A2C
+encoders: [resnet50, gigapath-flash, virchow2]  # 06 §16.1 H5 表序
+levels: [3, 5, 7, null]                         # null 打印 / 汇总一律叫 full（G1）
+seeds: [0, 1, 2]
+total_timesteps: 500000
+configs:                                        # 每档 L 的环境 + PPO 配置（max_step 按 L 不同）
+  3: configs/ppo_l3.yaml
+  5: configs/ppo_l5.yaml
+  7: configs/ppo_l7.yaml
+  null: configs/ppo_lnull.yaml
+extra:
+  # pixel 对照：只 PPO × L ∈ {3, 5} × 3 seeds（6 个；pixel 无 afterstate）
+  - {algo: ppo, obs_mode: pixel, obs_context: null, levels: [3, 5]}
+  # F5 主结论列补到 5 seeds：PPO × E*（28 定为 virchow2）× 四档 L × seeds 3, 4（8 个）
+  - {algo: ppo, encoder: virchow2, seeds: [3, 4]}
+parallel: 8          # 旧键（任务书 29 §2 原文）；实际并发按下面的内存预算排队（06 §16.1 H4）
+run_order: [ppo, dqn, qrdqn, rppo, pixel]   # --run 启动顺序（任务书 30 步骤 1）；pixel 最后
+gpus: [0, 1]
+per_gpu: 5
+budget: 100          # GB
+reserve: 8           # GB
+# 单 run 估算内存（GB）：PPO 为 28 实测 RSS 峰值上取整（virchow2 19.4 / resnet50 17.2 /
+# gigapath-flash 10.1，06 §16.1 H4 的 25 / 19 / 15 保留作上界）；DQN / QR-DQN = PPO + replay
+# buffer 填满（29 实测：resnet50 11.5、virchow2 14.2 GB；gigapath-flash 按维度推 2.2 GB）；
+# RecurrentPPO 按 29 冒烟峰值。pixel 无特征缓存，按 29 冒烟外推。
+mem_gb:
+  ppo:   {resnet50: 19, gigapath-flash: 15, virchow2: 25, pixel: 12}
+  dqn:   {resnet50: 31, gigapath-flash: 18, virchow2: 40}
+  qrdqn: {resnet50: 31, gigapath-flash: 18, virchow2: 40}
+  rppo:  {resnet50: 21, gigapath-flash: 16, virchow2: 27}
+refs:                # 参照策略 CSV（run_policy 输出），一并进长表 / 宽表（只取 L ∈ {3, 5, 7, full}）
+  - records/2026-09-29-scale/policies/random-c16val-L*.csv     # 26：random ×8 / 窗口
+  - records/2026-09-29-scale/policies/greedy-c16val-L*.csv
+  - records/2026-09-29-scale/policies/bfs-c16val-L*.csv
+  - records/2026-09-30-references/policies/*-c16val-L*.csv     # 29：exhaustive / cd / ss / abmil@k
+il_runs: true        # bc-bfs / dagger-bfs（29-F2）的 runs/*-{bc,dagger}-bfs-<enc>-l<L>-s<k>，训练末同口径评估
+eval_windows: splits/c16-eval-windows.csv   # 参照 / IL 的 label、bfs_steps 与 full 表头的 L_full
+step_mult_eval:      # 06 §15.3 F15：max_step ×2 / ×4 只评 PPO × E*（任务书 30 步骤 3）
+  algo: ppo
+  encoder: virchow2
+  mults: [2, 4]
+  modes: [det, sto]

@@ -1,0 +1,4 @@
+slide,window,run,tumor_frac,ppo_steps,n_fail_seeds,bfs_lateral,selected
+test_105,10 0 0,paper-B2-lr1e-4-n2048-e0-s0,1.0000,36,3,4,1
+test_002,11 0 4,paper-B2-lr1e-4-n2048-e0-s0,0.8578,36,3,11,1
+test_082,11 1 2,paper-B2-lr1e-4-n2048-e0-s2,0.5734,36,3,2,1
